@@ -8,10 +8,13 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-11-20 12:05",
+  updated: "2026-11-23 12:05",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+F|29922906|W|1821|Vi|16|7|5|12|41|190|54|3|Average|1|Poppy;Vi;Diana;Caitlyn;Lux;Teemo;Locke;Azir;Kalista;Nautilus|Franman #EUW;;iBlacck #EUW;AllMuted49 #EUW;Yan Diomandé #Yan D;khantrast #khan;GodZelnite #6828;FARINHA PINDUCA #br1;Cuore #001;alma #nade
+F|29922869|W|922|Rammus|9|4|1|4|38|100|61|4|Victor|1|Darius;Rammus;Ezreal;Jhin;Miss Fortune;Volibear;Talon;Nasus;Locke;Poppy|Dianos #EUW;;Andrea Tegliardi #free;AllMuted49 #EUW;Yan Diomandé #Yan D;Whelps #EUW;Joshuappel #EUW;Naïl #0211;ドキドキ #7798;Fyrgon #3379
+F|29922844|D|1396|Wukong|12|4|7|2|75|131|41|0|Struggle|1|Nasus;Wukong;Kassadin;Jinx;Lulu;Garen;Lillia;Singed;Miss Fortune;Zilean|Muan y Jedio #EUW27;;Nécora Gigante #GIGA;AllMuted49 #EUW;Yan Diomandé #Yan D;Jxmxz #EUW;ladybuug #miiau;b10opp #b10op;Bababooey #1184;Rebomir #505
 F|29917202|D|2330|Karma|16|1|11|23|39|46|54|6|Downfall|4|Teemo;Briar;Akali;Jhin;Karma;Diana;Graves;Yone;Miss Fortune;Poppy|elquenuncahacena #EUW;Otp Fakêr #EUW;Panic QQ #EUW;AllMuted49 #EUW;;FRCH MEDGUEMRI #EUW;TTN RAY #TTN;Hodggg #2848;TTNightMareTT #EUW;ABDERAHMEN #444
 F|29915733|D|2256|Wukong|18|10|8|17|56|233|52|4|Unlucky|1|Malphite;Wukong;Vel'Koz;Jhin;Lux;Gnar;Jarvan IV;Sylas;Xayah;Rakan|j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;elquenuncahacena #EUW;Ryuni #6969;Diablo #malo;Pabluten #EUW;misaka #fent;CarlosKirollos #6969
 F|29914352|W|1677|Wukong|15|7|6|15|54|147|30|3|Unstoppable|1|Malphite;Wukong;Vel'Koz;Jhin;Senna;Volibear;Xin Zhao;Xerath;Lucian;Leona|j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;elquenuncahacena #EUW;HughJass123HD #EUW;ColdWaluigi #EUW;Coco270501 #EUW;Kaaminaru #666;minibav #EUW

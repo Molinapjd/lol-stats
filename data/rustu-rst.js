@@ -9,10 +9,12 @@ window.LOL_DATA["rustu-rst"] = {
   tag: "rst",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Rustu-rst",
-  updated: "2026-11-20 12:35",
+  updated: "2026-11-23 12:35",
   rank: { solo: "Platinum 4 · 80 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29920138|W|1715|Xin Zhao|18|16|18|31|65|54||8|Resilient|6|Lux;Corki;Senna;Shaco;Sejuani;Samira;Xin Zhao;Jax;Karthus;Ahri|U6U0T0rNbDjLjDn5 #EUW;Navidia2612 #2612;Dragonaro #EUW;PiOoNic3 #EUW;striKer314 #EUW;Josiso #Mongo;;j3pi #EUW;GrosZobTuKleh #8786;Vrains #0404
+A|29920106|D|1527|Vel'Koz|18|9|20|45|83|58||0|Unyielding|1|Syndra;Vel'Koz;Sivir;Cho'Gath;Jhin;Alistar;Sona;LeBlanc;Karthus;Lucian|Josiso #Mongo;;j3pi #EUW;JoJoKr3 #EUW;Corniflex #FROG;yakamushi #EUW;Louwy #EUW;Fiss Mortunee #EUW;Kinderknödel #EUW;G0RILLV #BER
 S|29902367|W|1955|Lulu|15|2|5|18|54|29|42|3|Late bloomer|9|Yorick;Viego;Xerath;Miss Fortune;Nami;Mordekaiser;Lee Sin;Akshan;Jinx;Lulu|NaySparrøw #EUW;RedBloodOO #EUW;B2F Vadi #EUW;MA1N M1D Sucks #EUW;Julietex #EUW;IlLordB33 #EUW;Jaimichu03 #EUW;CloseObiwan #EUW;AllMuted49 #EUW;
 S|29897156|W|1845|Zyra|14|2|3|17|45|47|49|0|Late bloomer|4|Riven;Talon;Lissandra;Ezreal;Zyra;Darius;Viego;Ekko;Samira;Blitzcrank|SSUSIDYASRUSTOYA #14BB;NSX1990 #CAR;Kurisutofua #EUW;LearningSoloQ #ggwp;;SAKKOU #EUWW;Conor McNeckhurt #4270;GEkko #TSG;Coltaniacus #EUW;OSaftPresse #5868
 S|29895759|D|2035|Senna|16|10|6|12|65|69|45|0|Slow starter|4|Gangplank;Ekko;Yasuo;Seraphine;Senna;Mordekaiser;Master Yi;Malzahar;Zeri;Camille|bob0yaga #EUW;I Forgave Yasuo #BRI;its Shadow diff #DOUBA;Neeko #Carry;;komrade bizzanov #EUW;TsuKem #EUW;Smilingdeath #6555;TuPetiPeni #3365;Mariolo231 #EUW

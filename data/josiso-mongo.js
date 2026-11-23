@@ -8,10 +8,12 @@ window.LOL_DATA["josiso-mongo"] = {
   tag: "Mongo",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Josiso-Mongo",
-  updated: "2026-11-20 12:30",
+  updated: "2026-11-23 12:30",
   rank: { solo: "Gold 2 · 28 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29920138|W|1715|Samira|18|13|24|26|54|77||10|Struggle|5|Lux;Corki;Senna;Shaco;Sejuani;Samira;Xin Zhao;Jax;Karthus;Ahri|U6U0T0rNbDjLjDn5 #EUW;Navidia2612 #2612;Dragonaro #EUW;PiOoNic3 #EUW;striKer314 #EUW;;Rustu #rst;j3pi #EUW;GrosZobTuKleh #8786;Vrains #0404
+A|29920106|D|1527|Syndra|18|9|22|37|71|58||9|Struggle|0|Syndra;Vel'Koz;Sivir;Cho'Gath;Jhin;Alistar;Sona;LeBlanc;Karthus;Lucian|;Rustu #rst;j3pi #EUW;JoJoKr3 #EUW;Corniflex #FROG;yakamushi #EUW;Louwy #EUW;Fiss Mortunee #EUW;Kinderknödel #EUW;G0RILLV #BER
 S|29902280|W|1547|Miss Fortune|13|11|6|13|53|153|71|2|Unstoppable|8|Irelia;Amumu;Lissandra;Yunara;Morgana;Darius;Sylas;Lux;Miss Fortune;Senna|GoogleWasMyIdea #0923;xcelnt #EUW;tagex #EUW;Thibz #404;ZWistaria #EUW;Q U I N C Y #2890;MR batman #EUW;dameungrrr #xxxx;;Yan Diomandé #Yan D
 S|29901526|D|1943|Vi|17|9|8|15|53|196|58|3|Unlucky|6|Aatrox;Fizz;Lux;Caitlyn;Blitzcrank;Pantheon;Vi;Ryze;Kai'Sa;Zyra|Loom #mag;Giavit #EUW;Arrrrrrrrrow #001;Apheliso #6161;WeareStronk #EUW;Domandal #7057;;믿음 소망 사랑 #DGT;센과 치히로의 행방확인 #KOR;Yan Diomandé #Yan D
 A|29898713|D|881|Amumu|14|2|12|36|76|25||7|Unlucky|5|Fiddlesticks;Twisted Fate;Zeri;Kassadin;Warwick;Amumu;Gragas;Neeko;Xayah;Anivia|pauloulou gumpy #EUW;MRnimps #6612;tipsy #Evil;bloodbunny #angel;royal cabellin #9307;;j3pi #EUW;Filosofofo #dncia;slliauxuangs #EUW;manp00vie #EUW

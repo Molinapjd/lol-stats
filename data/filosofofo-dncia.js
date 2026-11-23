@@ -9,10 +9,15 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-11-20 12:15",
+  updated: "2026-11-23 12:15",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29921335|W|1060|Gragas|18|6|12|24|57|5||8|Resilient|2|Smolder;Caitlyn;Gragas;Senna;Kai'Sa;Milio;Taliyah;Lucian;Yasuo;Kennen|Perzeusz #EUW;j3pi #EUW;;elquenuncahacena #EUW;érébus #8312;Srta MísticaG #EUW;tapionking #EUW;Brizi092 #EUW;mat1992 #EUW;Ędørąš #EUW
+A|29921313|W|1215|Malzahar|18|4|9|40|75|63||2|Victor|1|Tristana;Malzahar;Brand;Talon;Twitch;Malphite;Sona;Cassiopeia;Poppy;Viego|j3pi #EUW;;elquenuncahacena #EUW;Freborn1 #EUW;NaksAndrers #EUW;ninjafoul #EUW;Caillouteur #SKA;Shacodedorm1R #EUW;BudyGato #9596;vyper4656 #EUW
+A|29920070|D|1133|Vi|17|6|21|25|56|18||10|Struggle|1|Vel'Koz;Vi;Kassadin;Cho'Gath;Nasus;Sona;Miss Fortune;Bel'Veth;Ryze;Soraka|j3pi #EUW;;Yan Diomandé #Yan D;Bard Sidious #EUW;Joeker Mexicano #Yowi;Frozen #80085;TheFireRunner #EUW;Ekuliance #EUW;Uohz #CHN;Nico #18123
+N|29920048|D|1559|Mel|14|8|11|2|40|138|53|9|Struggle|7|Sett;Shaco;Ahri;Yone;Milio;Renekton;Briar;Mel;Kai'Sa;Darius|QYTE04 #6933;Luludu381 #5666;kyeahooooooooooo #KCWIN;ZED #Lovli;neli6424 #EUW;j3pi #EUW;Joeker Mexicano #Yowi;;DragonLayer #smash;Yan Diomandé #Yan D
+N|29920014|D|1751|Tristana|15|4|12|6|32|139|33|9|Unyielding|7|Volibear;Darius;Ekko;Miss Fortune;Brand;Vayne;Kindred;Tristana;Caitlyn;Ashe|STØRM #ΕUW;NØX #ΕUW;Bitter Loser #CRYME;SPARKYYY #0000;bruiserdog #EUW;j3pi #EUW;Joeker Mexicano #Yowi;;AGRl9346 #3392;Yan Diomandé #Yan D
 A|29918634|D|832|Malzahar|15|10|9|23|77|75||0|Unlucky|5|Xin Zhao;Kennen;Corki;Kalista;Gragas;Malzahar;Tristana;Cho'Gath;Blitzcrank;Zed|6DexteR9 #EUW;Woodinho #EUW;pathetic looser #KCORP;Speechless3210 #EUW;Curupira #1006;;elquenuncahacena #EUW;NL2years #EUW;AllMuted49 #EUW;Joeker Mexicano #Yowi
 N|29918617|D|917|Vel'Koz|9|0|6|0|0|80|17|10|Struggle|7|Kled;Tryndamere;Akshan;Viktor;Janna;Gwen;Briar;Vel'Koz;Caitlyn;Miss Fortune|abolfazl13cs #EUW;JhingleBalls4444 #4444;tarnished #korn;ylaxx #2514;Arnica #0142;Sheep003 #EUW;Joeker Mexicano #Yowi;;AllMuted49 #EUW;elquenuncahacena #EUW
 N|29918591|D|1638|Galio|14|0|9|7|23|144|28|10|Struggle|2|Ashe;Briar;Galio;Lucian;Nami;Darius;Jayce;Yone;Kai'Sa;Zoe|elquenuncahacena #EUW;Joeker Mexicano #Yowi;;AllMuted49 #EUW;MetaPolice #EU17;Kwik #UWU;欧阳绪木 #1201;СunnyLover #UWOOH;LittleAngel67 #tasty;Always Dreaming #ImGay

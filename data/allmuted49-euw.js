@@ -9,10 +9,13 @@ window.LOL_DATA["allmuted49-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/AllMuted49-EUW",
-  updated: "2026-11-20 12:00",
+  updated: "2026-11-23 12:00",
   rank: { solo: "Platinum 2 · 42 LP" },
   names: [], champs: [], badges: [],
   raw: `
+F|29922906|W|1821|Caitlyn|16|23|5|15|83|210|78|0|Unstoppable|3|Poppy;Vi;Diana;Caitlyn;Lux;Teemo;Locke;Azir;Kalista;Nautilus|Franman #EUW;DonPimPon #Espin;iBlacck #EUW;;Yan Diomandé #Yan D;khantrast #khan;GodZelnite #6828;FARINHA PINDUCA #br1;Cuore #001;alma #nade
+F|29922869|W|922|Jhin|11|10|0|2|57|126|82|0|Unstoppable|3|Darius;Rammus;Ezreal;Jhin;Miss Fortune;Volibear;Talon;Nasus;Locke;Poppy|Dianos #EUW;DonPimPon #Espin;Andrea Tegliardi #free;;Yan Diomandé #Yan D;Whelps #EUW;Joshuappel #EUW;Naïl #0211;ドキドキ #7798;Fyrgon #3379
+F|29922844|D|1396|Jinx|12|1|8|2|38|186|41|9|Struggle|3|Nasus;Wukong;Kassadin;Jinx;Lulu;Garen;Lillia;Singed;Miss Fortune;Zilean|Muan y Jedio #EUW27;DonPimPon #Espin;Nécora Gigante #GIGA;;Yan Diomandé #Yan D;Jxmxz #EUW;ladybuug #miiau;b10opp #b10op;Bababooey #1184;Rebomir #505
 A|29918634|D|832|Blitzcrank|15|9|8|24|77|4||7|Average|8|Xin Zhao;Kennen;Corki;Kalista;Gragas;Malzahar;Tristana;Cho'Gath;Blitzcrank;Zed|6DexteR9 #EUW;Woodinho #EUW;pathetic looser #KCORP;Speechless3210 #EUW;Curupira #1006;Filosofofo #dncia;elquenuncahacena #EUW;NL2years #EUW;;Joeker Mexicano #Yowi
 N|29918617|D|917|Caitlyn|9|7|6|1|100|112|55|0|Unlucky|8|Kled;Tryndamere;Akshan;Viktor;Janna;Gwen;Briar;Vel'Koz;Caitlyn;Miss Fortune|abolfazl13cs #EUW;JhingleBalls4444 #4444;tarnished #korn;ylaxx #2514;Arnica #0142;Sheep003 #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;;elquenuncahacena #EUW
 N|29918591|D|1638|Lucian|14|9|8|7|52|195|57|5|Unlucky|3|Ashe;Briar;Galio;Lucian;Nami;Darius;Jayce;Yone;Kai'Sa;Zoe|elquenuncahacena #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;;MetaPolice #EU17;Kwik #UWU;欧阳绪木 #1201;СunnyLover #UWOOH;LittleAngel67 #tasty;Always Dreaming #ImGay

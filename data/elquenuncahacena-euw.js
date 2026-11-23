@@ -9,10 +9,13 @@ window.LOL_DATA["elquenuncahacena-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/elquenuncahacena-EUW",
-  updated: "2026-11-20 12:10",
+  updated: "2026-11-23 12:10",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29921335|W|1060|Senna|18|4|10|31|66|40||6|Resilient|3|Smolder;Caitlyn;Gragas;Senna;Kai'Sa;Milio;Taliyah;Lucian;Yasuo;Kennen|Perzeusz #EUW;j3pi #EUW;Filosofofo #dncia;;érébus #8312;Srta MísticaG #EUW;tapionking #EUW;Brizi092 #EUW;mat1992 #EUW;Ędørąš #EUW
+A|29921313|W|1215|Brand|18|8|11|36|75|64||0|Leader|2|Tristana;Malzahar;Brand;Talon;Twitch;Malphite;Sona;Cassiopeia;Poppy;Viego|j3pi #EUW;Filosofofo #dncia;;Freborn1 #EUW;NaksAndrers #EUW;ninjafoul #EUW;Caillouteur #SKA;Shacodedorm1R #EUW;BudyGato #9596;vyper4656 #EUW
+S|29921288|D|1789|Malzahar|16|4|7|10|50|209|56|6|Unlucky|2|Volibear;Kayn;Malzahar;Kai'Sa;Mel;Kayle;Viego;Azir;Jhin;Seraphine|j3pi #EUW;Ace #爱吃香菜;;KaleMoiLeSif #KLASS;FireChaaa #EUW;Lealgesto #EUW;GreyGooseSlayer #AP7;Gave Up on Wins #idgf;Voi #3691;UnfortunateEvent #804
 A|29918634|D|832|Tristana|14|8|14|24|74|36||8|Unyielding|6|Xin Zhao;Kennen;Corki;Kalista;Gragas;Malzahar;Tristana;Cho'Gath;Blitzcrank;Zed|6DexteR9 #EUW;Woodinho #EUW;pathetic looser #KCORP;Speechless3210 #EUW;Curupira #1006;Filosofofo #dncia;;NL2years #EUW;AllMuted49 #EUW;Joeker Mexicano #Yowi
 N|29918617|D|917|Miss Fortune|8|1|6|7|100|18|41|7|Unlucky|9|Kled;Tryndamere;Akshan;Viktor;Janna;Gwen;Briar;Vel'Koz;Caitlyn;Miss Fortune|abolfazl13cs #EUW;JhingleBalls4444 #4444;tarnished #korn;ylaxx #2514;Arnica #0142;Sheep003 #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;AllMuted49 #EUW;
 N|29918591|D|1638|Ashe|15|1|10|8|29|145|32|9|Struggle|0|Ashe;Briar;Galio;Lucian;Nami;Darius;Jayce;Yone;Kai'Sa;Zoe|;Joeker Mexicano #Yowi;Filosofofo #dncia;AllMuted49 #EUW;MetaPolice #EU17;Kwik #UWU;欧阳绪木 #1201;СunnyLover #UWOOH;LittleAngel67 #tasty;Always Dreaming #ImGay

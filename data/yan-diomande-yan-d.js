@@ -9,10 +9,18 @@ window.LOL_DATA["yan-diomande-yan-d"] = {
   tag: "Yan D",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Yan%20Diomand%C3%A9-Yan%20D",
-  updated: "2026-11-20 12:40",
+  updated: "2026-11-23 12:40",
   rank: { solo: "Gold 3 · 86 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29922988|D|1680|Rumble|18|15|17|37|66|83||0|Unyielding|1|Cho'Gath;Rumble;Qiyana;Singed;Master Yi;Sivir;Veigar;Kindred;Talon;Brand|j3pi #EUW;;Nanthexx #EUW;MaverickF18 #EUW;Joeker Mexicano #Yowi;sxtii #sxti;ProfJamNosÁcidos #FFFFF;Edulindoia #BRA;Hiro11632 #EUW;batidodefresa #6257
+N|29922957|D|1742|Senna|15|3|9|6|35|157|27|10|Struggle|2|Cho'Gath;Briar;Senna;Xayah;Lux;Gwen;Talon;Mel;Zeri;Malphite|j3pi #EUW;Joeker Mexicano #Yowi;;Daycko #1997;Rosie #nene;LordVonChicken #EUW;zeri in lap irl #EUW;RichiKing #EUW;LorDT22 #EUW;H3X #NOOB
+F|29922906|W|1821|Lux|15|10|5|23|72|60|77|2|Leader|4|Poppy;Vi;Diana;Caitlyn;Lux;Teemo;Locke;Azir;Kalista;Nautilus|Franman #EUW;DonPimPon #Espin;iBlacck #EUW;AllMuted49 #EUW;;khantrast #khan;GodZelnite #6828;FARINHA PINDUCA #br1;Cuore #001;alma #nade
+F|29922869|W|922|Miss Fortune|7|2|2|7|43|11|63|3|Unstoppable|4|Darius;Rammus;Ezreal;Jhin;Miss Fortune;Volibear;Talon;Nasus;Locke;Poppy|Dianos #EUW;DonPimPon #Espin;Andrea Tegliardi #free;AllMuted49 #EUW;;Whelps #EUW;Joshuappel #EUW;Naïl #0211;ドキドキ #7798;Fyrgon #3379
+F|29922844|D|1396|Lulu|10|1|6|2|38|19|33|10|Struggle|4|Nasus;Wukong;Kassadin;Jinx;Lulu;Garen;Lillia;Singed;Miss Fortune;Zilean|Muan y Jedio #EUW27;DonPimPon #Espin;Nécora Gigante #GIGA;AllMuted49 #EUW;;Jxmxz #EUW;ladybuug #miiau;b10opp #b10op;Bababooey #1184;Rebomir #505
+A|29920070|D|1133|Kassadin|18|16|17|23|71|32||7|Unyielding|2|Vel'Koz;Vi;Kassadin;Cho'Gath;Nasus;Sona;Miss Fortune;Bel'Veth;Ryze;Soraka|j3pi #EUW;Filosofofo #dncia;;Bard Sidious #EUW;Joeker Mexicano #Yowi;Frozen #80085;TheFireRunner #EUW;Ekuliance #EUW;Uohz #CHN;Nico #18123
+N|29920048|D|1559|Darius|12|2|10|11|52|26|44|8|Struggle|9|Sett;Shaco;Ahri;Yone;Milio;Renekton;Briar;Mel;Kai'Sa;Darius|QYTE04 #6933;Luludu381 #5666;kyeahooooooooooo #KCWIN;ZED #Lovli;neli6424 #EUW;j3pi #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;DragonLayer #smash;
+N|29920014|D|1751|Ashe|14|3|11|17|65|22|55|6|Downfall|9|Volibear;Darius;Ekko;Miss Fortune;Brand;Vayne;Kindred;Tristana;Caitlyn;Ashe|STØRM #ΕUW;NØX #ΕUW;Bitter Loser #CRYME;SPARKYYY #0000;bruiserdog #EUW;j3pi #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;AGRl9346 #3392;
 A|29913036|W|1253|Ezreal|18|20|5|23|73|69||0|Late bloomer|8|Yone;Hwei;Blitzcrank;Cho'Gath;Vel'Koz;Talon;Thresh;Janna;Ezreal;Sylas|Wiiime #123;Matt Budi #128;Payana #EUW;fullsidestep #EUW;Payane #8528;CaptaínKaracho #6391;j3pi #EUW;Filosofofo #dncia;;Joeker Mexicano #Yowi
 N|29913012|D|2012|Ashe|14|6|13|17|68|36|71|7|Unlucky|9|Qiyana;Rammus;Ahri;Brand;Amumu;Zac;Briar;Vel'Koz;Jinx;Ashe|QZDSGSDFQSD #QSD;Zhongli #GE0;Fleur #Insta;Berrry2020 #EUW;aMaaZe #2342;DoOwY #7789;Joeker Mexicano #Yowi;Filosofofo #dncia;j3pi #EUW;
 N|29912970|D|2056|Nautilus|15|3|9|21|65|40|61|5|Unlucky|4|Tryndamere;Briar;Galio;Miss Fortune;Nautilus;Garen;Ekko;Zoe;Jinx;Leona|Nénuphar De Cire #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;j3pi #EUW;;Lécheur de Pied #KIFF;Aventurine #ODDS;Anorak #BIRD;PowPowsMommy #JINX;OpiumOtter #SUCHT
