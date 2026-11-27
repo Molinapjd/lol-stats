@@ -9,10 +9,14 @@ window.LOL_DATA["allmuted49-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/AllMuted49-EUW",
-  updated: "2026-11-23 12:00",
+  updated: "2026-11-27 19:59",
   rank: { solo: "Platinum 2 · 42 LP" },
   names: [], champs: [], badges: [],
   raw: `
+S|29928640|D|1430|Jhin|12|5|6|6|55|185|53|0|Unlucky|8|Dr. Mundo;Kayn;Zoe;Caitlyn;Lux;Pantheon;Graves;Azir;Jhin;Poppy|Jeamblitout #9934;Im Ornny #Mins;Outsider #YEP;Patrick Jane #01580;ATOMYZ #347;DeriusFrosty #Frost;ORENGUL #1010;CadDeb #EUW;;jiazy #EUW
+S|29928610|D|302|Jhin|4|1|0|1|100|48|57|0|Innocent|8|Garen;Vi;Galio;Yunara;Lulu;Shen;Rengar;Katarina;Jhin;Poppy|Jio4 #EUW;Barrigadas #EUW;Bornagain012 #3518;Gumamushi #Dekan;ren #l0ck;EzTaker #69420;The Adrasil #EUW;megaskici #6776;;jiazy #EUW
+A|29925806|W|1380|Draven|18|21|13|33|60|58||2|Victor|9|Sion;Maokai;Fiddlesticks;Malphite;Zaahen;Mordekaiser;Teemo;Master Yi;Kog'Maw;Draven|systox #EUW;HyèneVegan #EUW;BoeufVegan #AIX;alexisayko #EUW;Devvz #2050;Der Hüpfburgmann #EUW;j3pi #EUW;DonPimPon #Espin;Yan Diomandé #Yan D;
+N|29924373|W|1769|Caitlyn|15|12|6|6|56|206|55|0|Unstoppable|3|Malphite;Vi;Syndra;Caitlyn;Lux;Shaco;Rammus;Ahri;Miss Fortune;Sona|j3pi #EUW;DonPimPon #Espin;SnakeDona #SNAKE;;Yan Diomandé #Yan D;DUKAMIG #EUW;Hattmannen #00001;HP Jackemon #Frog;HPMM0I #EUW;LaJoueMasquée #EUW
 F|29922906|W|1821|Caitlyn|16|23|5|15|83|210|78|0|Unstoppable|3|Poppy;Vi;Diana;Caitlyn;Lux;Teemo;Locke;Azir;Kalista;Nautilus|Franman #EUW;DonPimPon #Espin;iBlacck #EUW;;Yan Diomandé #Yan D;khantrast #khan;GodZelnite #6828;FARINHA PINDUCA #br1;Cuore #001;alma #nade
 F|29922869|W|922|Jhin|11|10|0|2|57|126|82|0|Unstoppable|3|Darius;Rammus;Ezreal;Jhin;Miss Fortune;Volibear;Talon;Nasus;Locke;Poppy|Dianos #EUW;DonPimPon #Espin;Andrea Tegliardi #free;;Yan Diomandé #Yan D;Whelps #EUW;Joshuappel #EUW;Naïl #0211;ドキドキ #7798;Fyrgon #3379
 F|29922844|D|1396|Jinx|12|1|8|2|38|186|41|9|Struggle|3|Nasus;Wukong;Kassadin;Jinx;Lulu;Garen;Lillia;Singed;Miss Fortune;Zilean|Muan y Jedio #EUW27;DonPimPon #Espin;Nécora Gigante #GIGA;;Yan Diomandé #Yan D;Jxmxz #EUW;ladybuug #miiau;b10opp #b10op;Bababooey #1184;Rebomir #505

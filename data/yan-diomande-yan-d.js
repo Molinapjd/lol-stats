@@ -9,10 +9,21 @@ window.LOL_DATA["yan-diomande-yan-d"] = {
   tag: "Yan D",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Yan%20Diomand%C3%A9-Yan%20D",
-  updated: "2026-11-23 12:40",
+  updated: "2026-11-27 20:05",
   rank: { solo: "Gold 3 · 86 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29928763|D|1322|Renata Glasc|18|2|12|31|75|18||9|Struggle|4|Jayce;Renekton;Seraphine;Samira;Renata Glasc;Ahri;Ziggs;Jhin;Milio;Amumu|Major Badger #EUW;j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;;Rambooo62 #EUW;Frekkled #EUW;mANJAS #mnjas;Rogal Dorn #IMPFI;NABIL FEKIR #kacci
+A|29928734|D|973|Master Yi|15|6|10|17|70|39||7|Struggle|7|Senna;Sivir;Leona;Jinx;Naafiri;Veigar;Aphelios;Master Yi;Lillia;Orianna|Broodbakker Bram #JUMBO;Dragonaro #EUW;Bec0n #EUW;HellScore Soul #EUW;KC Zarck067 #5793;Filosofofo #dncia;DonPimPon #Espin;;zxxcosmaii #9924;Westromz #1170
+F|29928713|D|2235|Senna|16|6|10|12|46|49|54|7|Downfall|9|Tahm Kench;Kha'Zix;Vladimir;Twitch;Nami;Illaoi;Zed;Vel'Koz;Miss Fortune;Senna|weweweeeeeeeeeww #EUW;Atis93 #EUW;Esilder #EUW;1ncreator #6600;Dofuega #EUW;Feuer Lukas #112;Luli200 #EUW;Filosofofo #dncia;DonPimPon #Espin;
+F|29928665|W|1865|Lux|14|3|9|19|51|44|57|3|Unstoppable|9|Tahm Kench;Naafiri;Zoe;Jinx;Seraphine;Gangplank;Briar;Vel'Koz;Miss Fortune;Lux|boobylana #555;Fizz n Chips #XYZ;Mypz #EUW;EchoSteron #Echo;Ansel #Lucik;Jp27 #8002;Griziquent #EUW;Filosofofo #dncia;DonPimPon #Espin;
+S|29927278|W|1721|Senna|14|5|4|18|59|22|62|0|Unstoppable|4|Teemo;Gragas;Lux;Miss Fortune;Senna;Sett;Lillia;Vel'Koz;Kai'Sa;Neeko|sneakysneaky #2627;Kinglol321 #king;Lovelyster #EUW;Josiso #Mongo;;Elninobino #BENZ;MOUADH 2 #6969;xXI3lackkniv3Xx #EUW;7upTeaV #EUW;WhiteToyako52 #EUW
+A|29925806|W|1380|Kog'Maw|18|5|15|52|63|30||3|Late bloomer|8|Sion;Maokai;Fiddlesticks;Malphite;Zaahen;Mordekaiser;Teemo;Master Yi;Kog'Maw;Draven|systox #EUW;HyèneVegan #EUW;BoeufVegan #AIX;alexisayko #EUW;Devvz #2050;Der Hüpfburgmann #EUW;j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW
+F|29925779|W|1692|Malzahar|18|12|3|8|54|265|74|0|Leader|7|Yorick;Qiyana;Lux;Ashe;Sona;Malphite;Evelynn;Malzahar;Cho'Gath;Swain|CrisCura #EUW;Nougatelli21 #4695;GEILOSCHMEILO #EUW;Funkill #EUW;MadeInNorthKorea #6969;j3pi #EUW;DonPimPon #Espin;;Bluejob #EUW;Deathlols #EUW
+F|29925740|W|1257|Lux|14|9|1|5|38|183|56|3|Late bloomer|7|Yone;Kayn;Xerath;Vayne;Tahm Kench;Malphite;Rammus;Lux;Samira;Morgana|Christian Diorro #EUW;psloow #EUW;Saman #9968;Ozimellow #1337;Kas1z #5413;j3pi #EUW;DonPimPon #Espin;;YesItIsBabe #4038;NotMyFault #Babe
+A|29924506|W|902|Ashe|16|8|8|42|74|30||4|Unstoppable|8|Trundle;Renekton;Cho'Gath;Sett;Kassadin;Draven;Miss Fortune;Ambessa;Ashe;Ryze|xXx Johnny S1ns #EUW;TimelessPanda #EUW;Dolan #666;Dolandinos #EUW;Adiscovery #666;Tenesiz3 #EUW;j3pi #EUW;DonPimPon #Espin;;shocckk3 #111
+F|29924487|D|2475|Malzahar|18|8|9|8|44|306|27|6|Struggle|7|Vladimir;Warwick;Lux;Kai'Sa;Soraka;Yorick;Briar;Malzahar;Ezreal;Xerath|Inyxa #FF15;thanos433 #EUW;Cuzima #404;Celestia #FF15;LewisZero #EUW;j3pi #EUW;DonPimPon #Espin;;ルルーシュヴィブリタニア #CODE;泉こなた #nyaa
+N|29924373|W|1769|Lux|13|2|9|17|59|43|52|5|Victor|4|Malphite;Vi;Syndra;Caitlyn;Lux;Shaco;Rammus;Ahri;Miss Fortune;Sona|j3pi #EUW;DonPimPon #Espin;SnakeDona #SNAKE;AllMuted49 #EUW;;DUKAMIG #EUW;Hattmannen #00001;HP Jackemon #Frog;HPMM0I #EUW;LaJoueMasquée #EUW
 A|29922988|D|1680|Rumble|18|15|17|37|66|83||0|Unyielding|1|Cho'Gath;Rumble;Qiyana;Singed;Master Yi;Sivir;Veigar;Kindred;Talon;Brand|j3pi #EUW;;Nanthexx #EUW;MaverickF18 #EUW;Joeker Mexicano #Yowi;sxtii #sxti;ProfJamNosÁcidos #FFFFF;Edulindoia #BRA;Hiro11632 #EUW;batidodefresa #6257
 N|29922957|D|1742|Senna|15|3|9|6|35|157|27|10|Struggle|2|Cho'Gath;Briar;Senna;Xayah;Lux;Gwen;Talon;Mel;Zeri;Malphite|j3pi #EUW;Joeker Mexicano #Yowi;;Daycko #1997;Rosie #nene;LordVonChicken #EUW;zeri in lap irl #EUW;RichiKing #EUW;LorDT22 #EUW;H3X #NOOB
 F|29922906|W|1821|Lux|15|10|5|23|72|60|77|2|Leader|4|Poppy;Vi;Diana;Caitlyn;Lux;Teemo;Locke;Azir;Kalista;Nautilus|Franman #EUW;DonPimPon #Espin;iBlacck #EUW;AllMuted49 #EUW;;khantrast #khan;GodZelnite #6828;FARINHA PINDUCA #br1;Cuore #001;alma #nade

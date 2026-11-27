@@ -8,10 +8,20 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-11-23 12:05",
+  updated: "2026-11-27 20:00",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29928763|D|1322|Samira|18|20|20|17|84|84||7|Unyielding|3|Jayce;Renekton;Seraphine;Samira;Renata Glasc;Ahri;Ziggs;Jhin;Milio;Amumu|Major Badger #EUW;j3pi #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D;Rambooo62 #EUW;Frekkled #EUW;mANJAS #mnjas;Rogal Dorn #IMPFI;NABIL FEKIR #kacci
+A|29928734|D|973|Aphelios|15|5|13|17|67|47||9|Struggle|6|Senna;Sivir;Leona;Jinx;Naafiri;Veigar;Aphelios;Master Yi;Lillia;Orianna|Broodbakker Bram #JUMBO;Dragonaro #EUW;Bec0n #EUW;HellScore Soul #EUW;KC Zarck067 #5793;Filosofofo #dncia;;Yan Diomandé #Yan D;zxxcosmaii #9924;Westromz #1170
+F|29928713|D|2235|Miss Fortune|17|8|11|10|46|257|49|0|Unlucky|8|Tahm Kench;Kha'Zix;Vladimir;Twitch;Nami;Illaoi;Zed;Vel'Koz;Miss Fortune;Senna|weweweeeeeeeeeww #EUW;Atis93 #EUW;Esilder #EUW;1ncreator #6600;Dofuega #EUW;Feuer Lukas #112;Luli200 #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D
+F|29928665|W|1865|Miss Fortune|16|14|7|9|53|189|63|2|Unstoppable|8|Tahm Kench;Naafiri;Zoe;Jinx;Seraphine;Gangplank;Briar;Vel'Koz;Miss Fortune;Lux|boobylana #555;Fizz n Chips #XYZ;Mypz #EUW;EchoSteron #Echo;Ansel #Lucik;Jp27 #8002;Griziquent #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D
+A|29925806|W|1380|Master Yi|18|20|18|32|58|49||4|Rollercoaster|7|Sion;Maokai;Fiddlesticks;Malphite;Zaahen;Mordekaiser;Teemo;Master Yi;Kog'Maw;Draven|systox #EUW;HyèneVegan #EUW;BoeufVegan #AIX;alexisayko #EUW;Devvz #2050;Der Hüpfburgmann #EUW;j3pi #EUW;;Yan Diomandé #Yan D;AllMuted49 #EUW
+F|29925779|W|1692|Evelynn|16|9|2|9|49|179|53|2|Leader|6|Yorick;Qiyana;Lux;Ashe;Sona;Malphite;Evelynn;Malzahar;Cho'Gath;Swain|CrisCura #EUW;Nougatelli21 #4695;GEILOSCHMEILO #EUW;Funkill #EUW;MadeInNorthKorea #6969;j3pi #EUW;;Yan Diomandé #Yan D;Bluejob #EUW;Deathlols #EUW
+F|29925740|W|1257|Rammus|13|0|2|12|32|161|62|5|Victor|6|Yone;Kayn;Xerath;Vayne;Tahm Kench;Malphite;Rammus;Lux;Samira;Morgana|Christian Diorro #EUW;psloow #EUW;Saman #9968;Ozimellow #1337;Kas1z #5413;j3pi #EUW;;Yan Diomandé #Yan D;YesItIsBabe #4038;NotMyFault #Babe
+A|29924506|W|902|Ambessa|15|9|16|33|62|17||5|Victor|7|Trundle;Renekton;Cho'Gath;Sett;Kassadin;Draven;Miss Fortune;Ambessa;Ashe;Ryze|xXx Johnny S1ns #EUW;TimelessPanda #EUW;Dolan #666;Dolandinos #EUW;Adiscovery #666;Tenesiz3 #EUW;j3pi #EUW;;Yan Diomandé #Yan D;shocckk3 #111
+F|29924487|D|2475|Briar|18|5|14|12|47|256|40|9|Struggle|6|Vladimir;Warwick;Lux;Kai'Sa;Soraka;Yorick;Briar;Malzahar;Ezreal;Xerath|Inyxa #FF15;thanos433 #EUW;Cuzima #404;Celestia #FF15;LewisZero #EUW;j3pi #EUW;;Yan Diomandé #Yan D;ルルーシュヴィブリタニア #CODE;泉こなた #nyaa
+N|29924373|W|1769|Vi|17|6|6|11|53|237|63|4|Victor|1|Malphite;Vi;Syndra;Caitlyn;Lux;Shaco;Rammus;Ahri;Miss Fortune;Sona|j3pi #EUW;;SnakeDona #SNAKE;AllMuted49 #EUW;Yan Diomandé #Yan D;DUKAMIG #EUW;Hattmannen #00001;HP Jackemon #Frog;HPMM0I #EUW;LaJoueMasquée #EUW
 F|29922906|W|1821|Vi|16|7|5|12|41|190|54|3|Average|1|Poppy;Vi;Diana;Caitlyn;Lux;Teemo;Locke;Azir;Kalista;Nautilus|Franman #EUW;;iBlacck #EUW;AllMuted49 #EUW;Yan Diomandé #Yan D;khantrast #khan;GodZelnite #6828;FARINHA PINDUCA #br1;Cuore #001;alma #nade
 F|29922869|W|922|Rammus|9|4|1|4|38|100|61|4|Victor|1|Darius;Rammus;Ezreal;Jhin;Miss Fortune;Volibear;Talon;Nasus;Locke;Poppy|Dianos #EUW;;Andrea Tegliardi #free;AllMuted49 #EUW;Yan Diomandé #Yan D;Whelps #EUW;Joshuappel #EUW;Naïl #0211;ドキドキ #7798;Fyrgon #3379
 F|29922844|D|1396|Wukong|12|4|7|2|75|131|41|0|Struggle|1|Nasus;Wukong;Kassadin;Jinx;Lulu;Garen;Lillia;Singed;Miss Fortune;Zilean|Muan y Jedio #EUW27;;Nécora Gigante #GIGA;AllMuted49 #EUW;Yan Diomandé #Yan D;Jxmxz #EUW;ladybuug #miiau;b10opp #b10op;Bababooey #1184;Rebomir #505

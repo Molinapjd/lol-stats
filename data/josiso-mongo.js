@@ -8,10 +8,11 @@ window.LOL_DATA["josiso-mongo"] = {
   tag: "Mongo",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Josiso-Mongo",
-  updated: "2026-11-23 12:30",
+  updated: "2026-11-27 20:03",
   rank: { solo: "Gold 2 · 28 LP" },
   names: [], champs: [], badges: [],
   raw: `
+S|29927278|W|1721|Miss Fortune|15|10|5|10|51|198|63|2|Unstoppable|3|Teemo;Gragas;Lux;Miss Fortune;Senna;Sett;Lillia;Vel'Koz;Kai'Sa;Neeko|sneakysneaky #2627;Kinglol321 #king;Lovelyster #EUW;;Yan Diomandé #Yan D;Elninobino #BENZ;MOUADH 2 #6969;xXI3lackkniv3Xx #EUW;7upTeaV #EUW;WhiteToyako52 #EUW
 A|29920138|W|1715|Samira|18|13|24|26|54|77||10|Struggle|5|Lux;Corki;Senna;Shaco;Sejuani;Samira;Xin Zhao;Jax;Karthus;Ahri|U6U0T0rNbDjLjDn5 #EUW;Navidia2612 #2612;Dragonaro #EUW;PiOoNic3 #EUW;striKer314 #EUW;;Rustu #rst;j3pi #EUW;GrosZobTuKleh #8786;Vrains #0404
 A|29920106|D|1527|Syndra|18|9|22|37|71|58||9|Struggle|0|Syndra;Vel'Koz;Sivir;Cho'Gath;Jhin;Alistar;Sona;LeBlanc;Karthus;Lucian|;Rustu #rst;j3pi #EUW;JoJoKr3 #EUW;Corniflex #FROG;yakamushi #EUW;Louwy #EUW;Fiss Mortunee #EUW;Kinderknödel #EUW;G0RILLV #BER
 S|29902280|W|1547|Miss Fortune|13|11|6|13|53|153|71|2|Unstoppable|8|Irelia;Amumu;Lissandra;Yunara;Morgana;Darius;Sylas;Lux;Miss Fortune;Senna|GoogleWasMyIdea #0923;xcelnt #EUW;tagex #EUW;Thibz #404;ZWistaria #EUW;Q U I N C Y #2890;MR batman #EUW;dameungrrr #xxxx;;Yan Diomandé #Yan D

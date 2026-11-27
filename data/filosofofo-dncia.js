@@ -9,10 +9,17 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-11-23 12:15",
+  updated: "2026-11-27 20:02",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29928820|D|1055|Pantheon|16|10|13|16|67|17||8|Struggle|6|Brand;Braum;Kog'Maw;Azir;Morgana;Caitlyn;Pantheon;Teemo;Volibear;Vladimir|5m3gm4 #Shwmp;SchwesterTrester #EUW;ChallengerHank #EUW;Padielninkas #EUW;Berzizou #Ber;j3pi #EUW;;vinssouko #EUW;LANATHERH0ADES #EUW;Vaagen #5827
+A|29928799|W|893|Vel'Koz|16|8|6|21|74|24||0|Late bloomer|2|Tristana;Twitch;Vel'Koz;Malzahar;Sett;Ezreal;Lee Sin;Zac;Taric;Lucian|Rinne #BEE;j3pi #EUW;;Arfof le fort #EUW;Kurireddo #ラムダ;zurub #2962;Afrojens #EUW;Lizardman69 #EUW;Kakabre Ritze #Sack;ilmaledetto #2323
+A|29928781|D|889|Kayle|15|10|11|15|78|29||0|Struggle|2|Amumu;Kalista;Kayle;Yasuo;Poppy;Tristana;Fiddlesticks;Smolder;Gnar;Dr. Mundo|GreenXtra #EUW;j3pi #EUW;;Vhegar #114;feyne #294;r4pwnzL0rch #EUW;Alistirik #EUW;zurub #2962;PurpleHydra #420;baru #SMR
+A|29928763|D|1322|Seraphine|18|11|12|20|70|40||8|Downfall|2|Jayce;Renekton;Seraphine;Samira;Renata Glasc;Ahri;Ziggs;Jhin;Milio;Amumu|Major Badger #EUW;j3pi #EUW;;DonPimPon #Espin;Yan Diomandé #Yan D;Rambooo62 #EUW;Frekkled #EUW;mANJAS #mnjas;Rogal Dorn #IMPFI;NABIL FEKIR #kacci
+A|29928734|D|973|Veigar|15|4|9|17|64|32||10|Struggle|5|Senna;Sivir;Leona;Jinx;Naafiri;Veigar;Aphelios;Master Yi;Lillia;Orianna|Broodbakker Bram #JUMBO;Dragonaro #EUW;Bec0n #EUW;HellScore Soul #EUW;KC Zarck067 #5793;;DonPimPon #Espin;Yan Diomandé #Yan D;zxxcosmaii #9924;Westromz #1170
+F|29928713|D|2235|Vel'Koz|17|9|10|4|33|198|62|8|Downfall|7|Tahm Kench;Kha'Zix;Vladimir;Twitch;Nami;Illaoi;Zed;Vel'Koz;Miss Fortune;Senna|weweweeeeeeeeeww #EUW;Atis93 #EUW;Esilder #EUW;1ncreator #6600;Dofuega #EUW;Feuer Lukas #112;Luli200 #EUW;;DonPimPon #Espin;Yan Diomandé #Yan D
+F|29928665|W|1865|Vel'Koz|17|6|4|8|33|177|48|4|Late bloomer|7|Tahm Kench;Naafiri;Zoe;Jinx;Seraphine;Gangplank;Briar;Vel'Koz;Miss Fortune;Lux|boobylana #555;Fizz n Chips #XYZ;Mypz #EUW;EchoSteron #Echo;Ansel #Lucik;Jp27 #8002;Griziquent #EUW;;DonPimPon #Espin;Yan Diomandé #Yan D
 A|29921335|W|1060|Gragas|18|6|12|24|57|5||8|Resilient|2|Smolder;Caitlyn;Gragas;Senna;Kai'Sa;Milio;Taliyah;Lucian;Yasuo;Kennen|Perzeusz #EUW;j3pi #EUW;;elquenuncahacena #EUW;érébus #8312;Srta MísticaG #EUW;tapionking #EUW;Brizi092 #EUW;mat1992 #EUW;Ędørąš #EUW
 A|29921313|W|1215|Malzahar|18|4|9|40|75|63||2|Victor|1|Tristana;Malzahar;Brand;Talon;Twitch;Malphite;Sona;Cassiopeia;Poppy;Viego|j3pi #EUW;;elquenuncahacena #EUW;Freborn1 #EUW;NaksAndrers #EUW;ninjafoul #EUW;Caillouteur #SKA;Shacodedorm1R #EUW;BudyGato #9596;vyper4656 #EUW
 A|29920070|D|1133|Vi|17|6|21|25|56|18||10|Struggle|1|Vel'Koz;Vi;Kassadin;Cho'Gath;Nasus;Sona;Miss Fortune;Bel'Veth;Ryze;Soraka|j3pi #EUW;;Yan Diomandé #Yan D;Bard Sidious #EUW;Joeker Mexicano #Yowi;Frozen #80085;TheFireRunner #EUW;Ekuliance #EUW;Uohz #CHN;Nico #18123
