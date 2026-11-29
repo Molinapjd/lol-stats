@@ -9,10 +9,19 @@ window.LOL_DATA["yan-diomande-yan-d"] = {
   tag: "Yan D",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Yan%20Diomand%C3%A9-Yan%20D",
-  updated: "2026-11-28 12:03",
+  updated: "2026-11-29 22:51",
   rank: { solo: "Gold 3 · 86 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29933114|D|1428|Bard|18|11|15|36|77|41||8|Downfall|7|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;Filosofofo #dncia;;Endermangue #EUW;Joeker Mexicano #Yowi
+N|29933084|D|1821|Diana|16|9|6|5|70|189|55|0|Unlucky|2|Fiddlesticks;Viego;Diana;Miss Fortune;Thresh;Fiora;Ambessa;Viktor;Malzahar;Zoe|snomek #CWL;Joeker Mexicano #Yowi;;Filosofofo #dncia;j3pi #EUW;Bydouille #0701;Rohel84 #66666;SanDSpearR #00000;Pirata30 #469;TwinkDiff #2006
+N|29933047|D|1552|Quinn|17|17|7|7|71|150|70|0|Unlucky|5|Jayce;Nocturne;Tahm Kench;Kog'Maw;Lux;Quinn;Briar;Galio;Miss Fortune;Amumu|Pigsy #XluvL;woutike #EUW;nedEO #EUW;Linkjc07 #MIMIC;Mhaide #IRON4;;Joeker Mexicano #Yowi;Filosofofo #dncia;j3pi #EUW;IsiisTheQeenツ #XOXO
+A|29933014|W|1095|Lucian|18|14|12|24|58|58||6|Resilient|7|Ekko;Fiora;Shyvana;Viktor;Volibear;Xerath;Sivir;Lucian;Bel'Veth;Veigar|jamentonnyy #EUW;Rune Med Helm #OSRS;ProtectFromMelee #LADS;Mash #24510;T1Bavon #24510;j3pi #EUW;Filosofofo #dncia;;Jhindiano Jones #6969;Joeker Mexicano #Yowi
+A|29931827|D|1015|Lillia|15|6|10|19|61|26||9|Downfall|8|Dr. Mundo;Gangplank;Galio;Brand;Sett;Fiddlesticks;Nidalee;Orianna;Lillia;Volibear|Nemo Hoes #EUW;theruls #EUW;Cannac #EUW;heysillybilly #EUW;Savage Akshan #Swing;alexoleao #EUW;Filosofofo #dncia;DonPimPon #Espin;;Rinmister #EUNE
+F|29931804|D|1632|Teemo|16|2|5|1|19|190|44|8|Struggle|0|Teemo;Rammus;Malzahar;Samira;Leona;Garen;Wukong;Galio;Vayne;Morgana|;DonPimPon #Espin;Filosofofo #dncia;十 Ｍｅｍｅｎｔｏ Ｍｏｒｉ 十 #ぷ   十;Bl4ckRaven #9801;soIo levling #EUW;Unknown Assasin #2003;cana1234 #EUW;Virus #V1R;Hijack Sylas #EUW
+S|29931758|W|1654|Zyra|13|1|8|13|40|45|52|7|Devoted|9|Quinn;Evelynn;Irelia;Nilah;Lulu;Yone;Riven;Yasuo;Miss Fortune;Zyra|k1Lo #EUW;torimori #waah;DarthRevaaan #SITH;puppytamer #choke;kornik01000010 #0000;Mr Sife #1671;REMlGRATlON #RAUS;Fıstık #000;DonPimPon #Espin;
+N|29931398|D|2009|Brand|15|7|7|10|71|70|63|0|Unlucky|4|Yorick;Vi;Viktor;Miss Fortune;Brand;Gwen;Hecarim;Aurora;Kai'Sa;Karma|j3pi #EUW;Joeker Mexicano #Yowi;Fëanor #Mgpt;Filosofofo #dncia;;faif #9919;Healini #1234;HolyDeathBringer #EUW;PedroMadeira9999 #EUW;Da1moz #EUW
+N|29931359|W|1831|Lux|14|4|5|23|63|62|53|3|Victor|9|Renekton;Master Yi;Irelia;Seraphine;Ashe;Yone;Briar;Vel'Koz;Miss Fortune;Lux|ninjasoumis #EUW;Cienfuegos208 #2623;DrustedEUW #19935;0neMilkshake #EUW;liimule #EUW;LEDERGET88 #EUW;Joeker Mexicano #Yowi;Filosofofo #dncia;j3pi #EUW;
 A|29928763|D|1322|Renata Glasc|18|2|12|31|75|18||9|Struggle|4|Jayce;Renekton;Seraphine;Samira;Renata Glasc;Ahri;Ziggs;Jhin;Milio;Amumu|Major Badger #EUW;j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;;Rambooo62 #EUW;Frekkled #EUW;mANJAS #mnjas;Rogal Dorn #IMPFI;NABIL FEKIR #kacci
 A|29928734|D|973|Master Yi|15|6|10|17|70|39||7|Struggle|7|Senna;Sivir;Leona;Jinx;Naafiri;Veigar;Aphelios;Master Yi;Lillia;Orianna|Broodbakker Bram #JUMBO;Dragonaro #EUW;Bec0n #EUW;HellScore Soul #EUW;KC Zarck067 #5793;Filosofofo #dncia;DonPimPon #Espin;;zxxcosmaii #9924;Westromz #1170
 F|29928713|D|2235|Senna|16|6|10|12|46|49|54|7|Downfall|9|Tahm Kench;Kha'Zix;Vladimir;Twitch;Nami;Illaoi;Zed;Vel'Koz;Miss Fortune;Senna|weweweeeeeeeeeww #EUW;Atis93 #EUW;Esilder #EUW;1ncreator #6600;Dofuega #EUW;Feuer Lukas #112;Luli200 #EUW;Filosofofo #dncia;DonPimPon #Espin;

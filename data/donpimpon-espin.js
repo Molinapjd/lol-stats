@@ -8,10 +8,13 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-11-28 12:03",
+  updated: "2026-11-29 22:45",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29931827|D|1015|Orianna|16|8|8|32|98|59||0|Unlucky|7|Dr. Mundo;Gangplank;Galio;Brand;Sett;Fiddlesticks;Nidalee;Orianna;Lillia;Volibear|Nemo Hoes #EUW;theruls #EUW;Cannac #EUW;heysillybilly #EUW;Savage Akshan #Swing;alexoleao #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D;Rinmister #EUNE
+F|29931804|D|1632|Rammus|14|3|4|5|50|165|47|0|Struggle|1|Teemo;Rammus;Malzahar;Samira;Leona;Garen;Wukong;Galio;Vayne;Morgana|Yan Diomandé #Yan D;;Filosofofo #dncia;十 Ｍｅｍｅｎｔｏ Ｍｏｒｉ 十 #ぷ   十;Bl4ckRaven #9801;soIo levling #EUW;Unknown Assasin #2003;cana1234 #EUW;Virus #V1R;Hijack Sylas #EUW
+S|29931758|W|1654|Miss Fortune|14|8|7|4|34|143|43|5|Rollercoaster|8|Quinn;Evelynn;Irelia;Nilah;Lulu;Yone;Riven;Yasuo;Miss Fortune;Zyra|k1Lo #EUW;torimori #waah;DarthRevaaan #SITH;puppytamer #choke;kornik01000010 #0000;Mr Sife #1671;REMlGRATlON #RAUS;Fıstık #000;;Yan Diomandé #Yan D
 A|29928763|D|1322|Samira|18|20|20|17|84|84||7|Unyielding|3|Jayce;Renekton;Seraphine;Samira;Renata Glasc;Ahri;Ziggs;Jhin;Milio;Amumu|Major Badger #EUW;j3pi #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D;Rambooo62 #EUW;Frekkled #EUW;mANJAS #mnjas;Rogal Dorn #IMPFI;NABIL FEKIR #kacci
 A|29928734|D|973|Aphelios|15|5|13|17|67|47||9|Struggle|6|Senna;Sivir;Leona;Jinx;Naafiri;Veigar;Aphelios;Master Yi;Lillia;Orianna|Broodbakker Bram #JUMBO;Dragonaro #EUW;Bec0n #EUW;HellScore Soul #EUW;KC Zarck067 #5793;Filosofofo #dncia;;Yan Diomandé #Yan D;zxxcosmaii #9924;Westromz #1170
 F|29928713|D|2235|Miss Fortune|17|8|11|10|46|257|49|0|Unlucky|8|Tahm Kench;Kha'Zix;Vladimir;Twitch;Nami;Illaoi;Zed;Vel'Koz;Miss Fortune;Senna|weweweeeeeeeeeww #EUW;Atis93 #EUW;Esilder #EUW;1ncreator #6600;Dofuega #EUW;Feuer Lukas #112;Luli200 #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D

@@ -8,10 +8,17 @@ window.LOL_DATA['joeker-mexicano-yowi'] = {
   tag: 'Yowi',
   region: 'EUW',
   source: 'https://op.gg/lol/summoners/euw/Joeker%20Mexicano-Yowi',
-  updated: '2026-11-28 12:03',
+  updated: '2026-11-29 22:48',
   rank: { solo: 'Sin clasificar' },
   names: [], champs: [], badges: [],
   raw: `
+A|29933114|D|1428|Senna|18|14|12|42|92|81||0|Unlucky|9|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;Filosofofo #dncia;Yan Diomandé #Yan D;Endermangue #EUW;
+N|29933084|D|1821|Viego|15|6|8|2|40|189|54|7|Downfall|1|Fiddlesticks;Viego;Diana;Miss Fortune;Thresh;Fiora;Ambessa;Viktor;Malzahar;Zoe|snomek #CWL;;Yan Diomandé #Yan D;Filosofofo #dncia;j3pi #EUW;Bydouille #0701;Rohel84 #66666;SanDSpearR #00000;Pirata30 #469;TwinkDiff #2006
+N|29933047|D|1552|Briar|14|5|7|14|56|166|68|5|Unlucky|6|Jayce;Nocturne;Tahm Kench;Kog'Maw;Lux;Quinn;Briar;Galio;Miss Fortune;Amumu|Pigsy #XluvL;woutike #EUW;nedEO #EUW;Linkjc07 #MIMIC;Mhaide #IRON4;Yan Diomandé #Yan D;;Filosofofo #dncia;j3pi #EUW;IsiisTheQeenツ #XOXO
+A|29933014|W|1095|Veigar|18|15|10|35|76|58||0|Victor|9|Ekko;Fiora;Shyvana;Viktor;Volibear;Xerath;Sivir;Lucian;Bel'Veth;Veigar|jamentonnyy #EUW;Rune Med Helm #OSRS;ProtectFromMelee #LADS;Mash #24510;T1Bavon #24510;j3pi #EUW;Filosofofo #dncia;Yan Diomandé #Yan D;Jhindiano Jones #6969;
+A|29932990|W|1235|Heimerdinger|18|11|7|25|61|75||0|Victor|9|Graves;Zoe;Bel'Veth;Tristana;Nami;Fiddlesticks;Renekton;Jayce;Ambessa;Heimerdinger|MeAnMaCh1nE #EUW;Edheldur7 #EUW;P2A #EUW;SaltLakeCities #EUW;juanmini #2811;Deserim #EUW;j3pi #EUW;Filosofofo #dncia;Emañuerson #EUW;
+N|29931398|D|2009|Vi|17|4|6|6|42|239|50|7|Downfall|1|Yorick;Vi;Viktor;Miss Fortune;Brand;Gwen;Hecarim;Aurora;Kai'Sa;Karma|j3pi #EUW;;Fëanor #Mgpt;Filosofofo #dncia;Yan Diomandé #Yan D;faif #9919;Healini #1234;HolyDeathBringer #EUW;PedroMadeira9999 #EUW;Da1moz #EUW
+N|29931359|W|1831|Briar|18|9|4|16|58|261|58|2|Unstoppable|6|Renekton;Master Yi;Irelia;Seraphine;Ashe;Yone;Briar;Vel'Koz;Miss Fortune;Lux|ninjasoumis #EUW;Cienfuegos208 #2623;DrustedEUW #19935;0neMilkshake #EUW;liimule #EUW;LEDERGET88 #EUW;;Filosofofo #dncia;j3pi #EUW;Yan Diomandé #Yan D
 A|29922988|D|1680|Master Yi|18|32|22|15|59|99||7|Unyielding|4|Cho'Gath;Rumble;Qiyana;Singed;Master Yi;Sivir;Veigar;Kindred;Talon;Brand|j3pi #EUW;Yan Diomandé #Yan D;Nanthexx #EUW;MaverickF18 #EUW;;sxtii #sxti;ProfJamNosÁcidos #FFFFF;Edulindoia #BRA;Hiro11632 #EUW;batidodefresa #6257
 N|29922957|D|1742|Briar|14|8|14|7|58|132|59|8|Downfall|1|Cho'Gath;Briar;Senna;Xayah;Lux;Gwen;Talon;Mel;Zeri;Malphite|j3pi #EUW;;Yan Diomandé #Yan D;Daycko #1997;Rosie #nene;LordVonChicken #EUW;zeri in lap irl #EUW;RichiKing #EUW;LorDT22 #EUW;H3X #NOOB
 A|29920070|D|1133|Nasus|18|7|15|29|65|41||9|Struggle|4|Vel'Koz;Vi;Kassadin;Cho'Gath;Nasus;Sona;Miss Fortune;Bel'Veth;Ryze;Soraka|j3pi #EUW;Filosofofo #dncia;Yan Diomandé #Yan D;Bard Sidious #EUW;;Frozen #80085;TheFireRunner #EUW;Ekuliance #EUW;Uohz #CHN;Nico #18123

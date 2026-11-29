@@ -9,10 +9,23 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-11-28 12:03",
+  updated: "2026-11-29 22:46",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29933114|D|1428|Ziggs|18|18|13|25|70|63||7|Downfall|6|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;;Yan Diomandé #Yan D;Endermangue #EUW;Joeker Mexicano #Yowi
+N|29933084|D|1821|Miss Fortune|15|3|6|1|20|188|42|10|Struggle|3|Fiddlesticks;Viego;Diana;Miss Fortune;Thresh;Fiora;Ambessa;Viktor;Malzahar;Zoe|snomek #CWL;Joeker Mexicano #Yowi;Yan Diomandé #Yan D;;j3pi #EUW;Bydouille #0701;Rohel84 #66666;SanDSpearR #00000;Pirata30 #469;TwinkDiff #2006
+N|29933047|D|1552|Galio|13|0|10|12|35|102|24|8|Struggle|7|Jayce;Nocturne;Tahm Kench;Kog'Maw;Lux;Quinn;Briar;Galio;Miss Fortune;Amumu|Pigsy #XluvL;woutike #EUW;nedEO #EUW;Linkjc07 #MIMIC;Mhaide #IRON4;Yan Diomandé #Yan D;Joeker Mexicano #Yowi;;j3pi #EUW;IsiisTheQeenツ #XOXO
+A|29933014|W|1095|Sivir|18|11|11|40|77|37||2|Victor|6|Ekko;Fiora;Shyvana;Viktor;Volibear;Xerath;Sivir;Lucian;Bel'Veth;Veigar|jamentonnyy #EUW;Rune Med Helm #OSRS;ProtectFromMelee #LADS;Mash #24510;T1Bavon #24510;j3pi #EUW;;Yan Diomandé #Yan D;Jhindiano Jones #6969;Joeker Mexicano #Yowi
+A|29932990|W|1235|Jayce|18|21|9|12|56|30||3|Victor|7|Graves;Zoe;Bel'Veth;Tristana;Nami;Fiddlesticks;Renekton;Jayce;Ambessa;Heimerdinger|MeAnMaCh1nE #EUW;Edheldur7 #EUW;P2A #EUW;SaltLakeCities #EUW;juanmini #2811;Deserim #EUW;j3pi #EUW;;Emañuerson #EUW;Joeker Mexicano #Yowi
+A|29932966|D|1249|Vel'Koz|18|9|11|19|70|58||0|Unyielding|7|Jax;Ziggs;Kai'Sa;Caitlyn;LeBlanc;Morgana;Renekton;Vel'Koz;Dr. Mundo;Mel|Seaikay #EUW;rasukani #EUW;BRAHASTA #EUW;CraftyAxel #EUW;Zuelahle #2789;Niujin #EUW;j3pi #EUW;;johnyboy01 #EUW;Sarah #7326
+A|29932943|D|951|Morgana|15|2|10|32|79|26||7|Rollercoaster|2|Hwei;Vayne;Morgana;Varus;Kha'Zix;Leona;Mel;Jarvan IV;Swain;Kindred|Karaka56 #EUW;j3pi #EUW;;Atsh #EUW;PhantomsCantHang #Mau5;MrBigbee #EUW;MangoTFT #1006;MewEx #991;Voxei #1996;Xachiru #0301
+A|29932923|D|1028|Quinn|15|8|14|11|58|12||10|Struggle|2|Zyra;Gnar;Quinn;Volibear;Morgana;Lux;Sett;Lee Sin;Fiddlesticks;Mel|Yamcha 420 #EUW;j3pi #EUW;;Lord SvS #EUW;Sakuragi 2 #EUW;zachcito #EUW;CEPAFIM #EUW;Alacran Morgan #EUW;Xfost98 #EUW;6lkjester #999
+A|29931827|D|1015|Nidalee|15|11|11|20|76|13||7|Unlucky|6|Dr. Mundo;Gangplank;Galio;Brand;Sett;Fiddlesticks;Nidalee;Orianna;Lillia;Volibear|Nemo Hoes #EUW;theruls #EUW;Cannac #EUW;heysillybilly #EUW;Savage Akshan #Swing;alexoleao #EUW;;DonPimPon #Espin;Yan Diomandé #Yan D;Rinmister #EUNE
+F|29931804|D|1632|Malzahar|15|1|4|5|38|215|40|7|Struggle|2|Teemo;Rammus;Malzahar;Samira;Leona;Garen;Wukong;Galio;Vayne;Morgana|Yan Diomandé #Yan D;DonPimPon #Espin;;十 Ｍｅｍｅｎｔｏ Ｍｏｒｉ 十 #ぷ   十;Bl4ckRaven #9801;soIo levling #EUW;Unknown Assasin #2003;cana1234 #EUW;Virus #V1R;Hijack Sylas #EUW
+A|29931425|W|1292|Morgana|18|8|12|41|75|55||4|Unstoppable|1|Master Yi;Morgana;Xerath;Mordekaiser;Rell;Ahri;Graves;Xayah;Udyr;Dr. Mundo|j3pi #EUW;;Bufas #8831;ShisuiUchihaxXx #EUW;DarkHours #173;CtrlAltDefeat #991;fFyaBetsy #EUW;stronny05 #3369;GothMommyChaser #6728;pspspspsspspspsp #6799
+N|29931398|D|2009|Miss Fortune|15|8|6|6|58|189|68|5|Unlucky|3|Yorick;Vi;Viktor;Miss Fortune;Brand;Gwen;Hecarim;Aurora;Kai'Sa;Karma|j3pi #EUW;Joeker Mexicano #Yowi;Fëanor #Mgpt;;Yan Diomandé #Yan D;faif #9919;Healini #1234;HolyDeathBringer #EUW;PedroMadeira9999 #EUW;Da1moz #EUW
+N|29931359|W|1831|Vel'Koz|16|7|6|14|49|189|45|4|Resilient|7|Renekton;Master Yi;Irelia;Seraphine;Ashe;Yone;Briar;Vel'Koz;Miss Fortune;Lux|ninjasoumis #EUW;Cienfuegos208 #2623;DrustedEUW #19935;0neMilkshake #EUW;liimule #EUW;LEDERGET88 #EUW;Joeker Mexicano #Yowi;;j3pi #EUW;Yan Diomandé #Yan D
 A|29928820|D|1055|Pantheon|16|10|13|16|67|17||8|Struggle|6|Brand;Braum;Kog'Maw;Azir;Morgana;Caitlyn;Pantheon;Teemo;Volibear;Vladimir|5m3gm4 #Shwmp;SchwesterTrester #EUW;ChallengerHank #EUW;Padielninkas #EUW;Berzizou #Ber;j3pi #EUW;;vinssouko #EUW;LANATHERH0ADES #EUW;Vaagen #5827
 A|29928799|W|893|Vel'Koz|16|8|6|21|74|24||0|Late bloomer|2|Tristana;Twitch;Vel'Koz;Malzahar;Sett;Ezreal;Lee Sin;Zac;Taric;Lucian|Rinne #BEE;j3pi #EUW;;Arfof le fort #EUW;Kurireddo #ラムダ;zurub #2962;Afrojens #EUW;Lizardman69 #EUW;Kakabre Ritze #Sack;ilmaledetto #2323
 A|29928781|D|889|Kayle|15|10|11|15|78|29||0|Struggle|2|Amumu;Kalista;Kayle;Yasuo;Poppy;Tristana;Fiddlesticks;Smolder;Gnar;Dr. Mundo|GreenXtra #EUW;j3pi #EUW;;Vhegar #114;feyne #294;r4pwnzL0rch #EUW;Alistirik #EUW;zurub #2962;PurpleHydra #420;baru #SMR
