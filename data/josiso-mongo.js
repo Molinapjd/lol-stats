@@ -8,7 +8,7 @@ window.LOL_DATA["josiso-mongo"] = {
   tag: "Mongo",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Josiso-Mongo",
-  updated: "2026-11-29 22:49",
+  updated: "2026-11-30 13:42",
   rank: { solo: "Gold 2 · 28 LP" },
   names: [], champs: [], badges: [],
   raw: `

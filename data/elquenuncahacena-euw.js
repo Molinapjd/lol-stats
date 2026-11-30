@@ -9,7 +9,7 @@ window.LOL_DATA["elquenuncahacena-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/elquenuncahacena-EUW",
-  updated: "2026-11-29 22:46",
+  updated: "2026-11-30 13:42",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
