@@ -9,10 +9,13 @@ window.LOL_DATA["rustu-rst"] = {
   tag: "rst",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Rustu-rst",
-  updated: "2026-11-30 13:42",
+  updated: "2026-12-01 16:36",
   rank: { solo: "Platinum 4 · 80 LP" },
   names: [], champs: [], badges: [],
   raw: `
+N|29934502|D|1670|Miss Fortune|13|5|11|16|64|37|70|5|Unlucky|4|Cho'Gath;Trundle;Vel'Koz;Kai'Sa;Miss Fortune;Kayn;Sion;Aurora;Caitlyn;Camille|j3pi #EUW;Dhib xD #EUW;Filosofofo #dncia;Joeker Mexicano #Yowi;;Ureshii #desu;Moutals #EUW;shadowMecherebel #6805;PissamNoob #GAZA;S7NS1Z #S7N
+N|29934468|W|1930|Talon|18|13|3|9|48|225|57|2|Leader|6|Shen;Udyr;Malzahar;Tristana;Neeko;Lee Sin;Talon;Galio;Miss Fortune;Thresh|BébéSchtroumpf #1505;ArcaneStorm1 #EUW;Cosmo Schtroumpf #GRAOU;GrandSchtroumpf #MSENP;SchtroumpfVolant #RV16;j3pi #EUW;;Filosofofo #dncia;pekk123 #EUNE;Knugg1 #EUW
+A|29934425|W|898|Katarina|15|20|12|18|83|22||0|Leader|5|Sejuani;Miss Fortune;Jinx;Sona;Fiddlesticks;Katarina;Corki;Anivia;Sett;Malphite|Reez1201 #EUW;Kanggu #EUW;STAR1K27 #LSG;샤말로우 #한섭1;셰프 드 퀴진 #amsyk;;j3pi #EUW;Filosofofo #dncia;Skjold #Poro;Joeker Mexicano #Yowi
 A|29920138|W|1715|Xin Zhao|18|16|18|31|65|54||8|Resilient|6|Lux;Corki;Senna;Shaco;Sejuani;Samira;Xin Zhao;Jax;Karthus;Ahri|U6U0T0rNbDjLjDn5 #EUW;Navidia2612 #2612;Dragonaro #EUW;PiOoNic3 #EUW;striKer314 #EUW;Josiso #Mongo;;j3pi #EUW;GrosZobTuKleh #8786;Vrains #0404
 A|29920106|D|1527|Vel'Koz|18|9|20|45|83|58||0|Unyielding|1|Syndra;Vel'Koz;Sivir;Cho'Gath;Jhin;Alistar;Sona;LeBlanc;Karthus;Lucian|Josiso #Mongo;;j3pi #EUW;JoJoKr3 #EUW;Corniflex #FROG;yakamushi #EUW;Louwy #EUW;Fiss Mortunee #EUW;Kinderknödel #EUW;G0RILLV #BER
 S|29902367|W|1955|Lulu|15|2|5|18|54|29|42|3|Late bloomer|9|Yorick;Viego;Xerath;Miss Fortune;Nami;Mordekaiser;Lee Sin;Akshan;Jinx;Lulu|NaySparrøw #EUW;RedBloodOO #EUW;B2F Vadi #EUW;MA1N M1D Sucks #EUW;Julietex #EUW;IlLordB33 #EUW;Jaimichu03 #EUW;CloseObiwan #EUW;AllMuted49 #EUW;

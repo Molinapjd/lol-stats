@@ -8,10 +8,13 @@ window.LOL_DATA['joeker-mexicano-yowi'] = {
   tag: 'Yowi',
   region: 'EUW',
   source: 'https://op.gg/lol/summoners/euw/Joeker%20Mexicano-Yowi',
-  updated: '2026-11-30 13:42',
+  updated: '2026-12-01 16:36',
   rank: { solo: 'Sin clasificar' },
   names: [], champs: [], badges: [],
   raw: `
+N|29934502|D|1670|Kai'Sa|13|12|5|7|58|187|80|0|Unlucky|3|Cho'Gath;Trundle;Vel'Koz;Kai'Sa;Miss Fortune;Kayn;Sion;Aurora;Caitlyn;Camille|j3pi #EUW;Dhib xD #EUW;Filosofofo #dncia;;Rustu #rst;Ureshii #desu;Moutals #EUW;shadowMecherebel #6805;PissamNoob #GAZA;S7NS1Z #S7N
+A|29934425|W|898|Malphite|17|6|7|28|74|32||4|Resilient|9|Sejuani;Miss Fortune;Jinx;Sona;Fiddlesticks;Katarina;Corki;Anivia;Sett;Malphite|Reez1201 #EUW;Kanggu #EUW;STAR1K27 #LSG;샤말로우 #한섭1;셰프 드 퀴진 #amsyk;Rustu #rst;j3pi #EUW;Filosofofo #dncia;Skjold #Poro;
+A|29934398|W|825|Gnar|15|6|8|28|63|30||5|Resilient|9|Vladimir;Nasus;Mel;Kai'Sa;Veigar;Corki;Braum;Briar;Orianna;Gnar|10IDays #EUW;C O C O G #EUW;JcSholby27 #ADC;IMC Bêrg #EUW;badsmite #f1d;j3pi #EUW;Bebert #3770;SoppGiro #1337;Paliche #9999;
 A|29933114|D|1428|Senna|18|14|12|42|92|81||0|Unlucky|9|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;Filosofofo #dncia;Yan Diomandé #Yan D;Endermangue #EUW;
 N|29933084|D|1821|Viego|15|6|8|2|40|189|54|7|Downfall|1|Fiddlesticks;Viego;Diana;Miss Fortune;Thresh;Fiora;Ambessa;Viktor;Malzahar;Zoe|snomek #CWL;;Yan Diomandé #Yan D;Filosofofo #dncia;j3pi #EUW;Bydouille #0701;Rohel84 #66666;SanDSpearR #00000;Pirata30 #469;TwinkDiff #2006
 N|29933047|D|1552|Briar|14|5|7|14|56|166|68|5|Unlucky|6|Jayce;Nocturne;Tahm Kench;Kog'Maw;Lux;Quinn;Briar;Galio;Miss Fortune;Amumu|Pigsy #XluvL;woutike #EUW;nedEO #EUW;Linkjc07 #MIMIC;Mhaide #IRON4;Yan Diomandé #Yan D;;Filosofofo #dncia;j3pi #EUW;IsiisTheQeenツ #XOXO

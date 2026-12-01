@@ -9,10 +9,13 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-11-30 13:42",
+  updated: "2026-12-01 16:36",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+N|29934502|D|1670|Vel'Koz|13|3|10|5|24|148|53|10|Downfall|2|Cho'Gath;Trundle;Vel'Koz;Kai'Sa;Miss Fortune;Kayn;Sion;Aurora;Caitlyn;Camille|j3pi #EUW;Dhib xD #EUW;;Joeker Mexicano #Yowi;Rustu #rst;Ureshii #desu;Moutals #EUW;shadowMecherebel #6805;PissamNoob #GAZA;S7NS1Z #S7N
+N|29934468|W|1930|Galio|17|3|5|13|35|196|56|4|Victor|7|Shen;Udyr;Malzahar;Tristana;Neeko;Lee Sin;Talon;Galio;Miss Fortune;Thresh|BébéSchtroumpf #1505;ArcaneStorm1 #EUW;Cosmo Schtroumpf #GRAOU;GrandSchtroumpf #MSENP;SchtroumpfVolant #RV16;j3pi #EUW;Rustu #rst;;pekk123 #EUNE;Knugg1 #EUW
+A|29934425|W|898|Anivia|16|5|8|24|63|28||8|Resilient|7|Sejuani;Miss Fortune;Jinx;Sona;Fiddlesticks;Katarina;Corki;Anivia;Sett;Malphite|Reez1201 #EUW;Kanggu #EUW;STAR1K27 #LSG;샤말로우 #한섭1;셰프 드 퀴진 #amsyk;Rustu #rst;j3pi #EUW;;Skjold #Poro;Joeker Mexicano #Yowi
 A|29933114|D|1428|Ziggs|18|18|13|25|70|63||7|Downfall|6|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;;Yan Diomandé #Yan D;Endermangue #EUW;Joeker Mexicano #Yowi
 N|29933084|D|1821|Miss Fortune|15|3|6|1|20|188|42|10|Struggle|3|Fiddlesticks;Viego;Diana;Miss Fortune;Thresh;Fiora;Ambessa;Viktor;Malzahar;Zoe|snomek #CWL;Joeker Mexicano #Yowi;Yan Diomandé #Yan D;;j3pi #EUW;Bydouille #0701;Rohel84 #66666;SanDSpearR #00000;Pirata30 #469;TwinkDiff #2006
 N|29933047|D|1552|Galio|13|0|10|12|35|102|24|8|Struggle|7|Jayce;Nocturne;Tahm Kench;Kog'Maw;Lux;Quinn;Briar;Galio;Miss Fortune;Amumu|Pigsy #XluvL;woutike #EUW;nedEO #EUW;Linkjc07 #MIMIC;Mhaide #IRON4;Yan Diomandé #Yan D;Joeker Mexicano #Yowi;;j3pi #EUW;IsiisTheQeenツ #XOXO

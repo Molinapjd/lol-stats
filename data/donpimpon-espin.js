@@ -8,7 +8,7 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-11-30 13:42",
+  updated: "2026-12-01 16:36",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
