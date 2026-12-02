@@ -9,10 +9,16 @@ window.LOL_DATA["elquenuncahacena-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/elquenuncahacena-EUW",
-  updated: "2026-12-01 16:36",
+  updated: "2026-12-02 12:00",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29936099|W|1217|Malphite|18|10|13|31|80|22||2|Late bloomer|4|Yunara;Renekton;Kai'Sa;Sivir;Malphite;Brand;Kennen;Viego;Corki;Thresh|LAL FabiNeo #EUW;Rizec #EUW;Aion Winter #EUW;j3pi #EUW;;RazDark #EUW;Barungatunga #EUW;FonsyTheFloyd #EUW;hbib chikh #EUW;Cyclops19 #FAR
+S|29936075|W|2014|Xin Zhao|18|12|5|16|62|255|47|0|Leader|1|Malphite;Xin Zhao;Veigar;Brand;Senna;Gangplank;Viego;Sylas;Smolder;Soraka|j3pi #EUW;;MahiLovni #PQTG;YiInvadeLvl2 #lvl2;TheCancer #699;FUGU POG AIM #VAMOS;dv9 #0000;eversince #7044;12secondes #300;pet girl #uwu
+A|29935913|D|1026|Caitlyn|16|6|9|17|52|70||9|Unyielding|3|Kog'Maw;Annie;Ashe;Caitlyn;LeBlanc;Garen;Bard;Senna;Xayah;Viktor|j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;;ºº PRØS ºº #EUW;Bambo #EUWdd;CocaïnoRapTimo0o #EUW;BattleGhostShdw #EUW;Nurplepgm #EUW;Brawin #EUW
+N|29935891|D|1824|Ashe|11|6|8|10|53|37|58|6|Rollercoaster|4|Volibear;Nidalee;Kassadin;Miss Fortune;Ashe;Gangplank;Naafiri;Ahri;Jinx;Alistar|j3pi #EUW;VoliBearGrills  #EUW;DonPimPon #Espin;Filosofofo #dncia;;jeyy #jey;3Lettuce #EUW;Kryvën #666;zecorvoo #EUW;SwearShewás18 #wasnt
+N|29935852|W|1291|Xin Zhao|14|5|1|7|41|166|48|3|Unstoppable|6|Shaco;Naafiri;Hwei;Zeri;Nautilus;Volibear;Xin Zhao;Galio;Samira;Swain|grey foolbaster #8916;Raymond #6099;Lukai #369;AkumuNeebz #EUW;Blaadklarthus #Rasta;j3pi #EUW;;Filosofofo #dncia;DonPimPon #Espin;Rmeireles14 #8123
+F|29935816|W|1466|Lux|14|10|3|16|65|118|71|2|Leader|2|Trundle;Wukong;Lux;Kog'Maw;Yuumi;Malphite;Master Yi;Ahri;Ezreal;Blitzcrank|j3pi #EUW;DonPimPon #Espin;;Obanaii #2612;Mitsuri #30050;Kleero #777;elpunchman #EUW;LUNINA #Прив;Yaguru808 #EUW;DorkyMittens #EUW
 A|29921335|W|1060|Senna|18|4|10|31|66|40||6|Resilient|3|Smolder;Caitlyn;Gragas;Senna;Kai'Sa;Milio;Taliyah;Lucian;Yasuo;Kennen|Perzeusz #EUW;j3pi #EUW;Filosofofo #dncia;;érébus #8312;Srta MísticaG #EUW;tapionking #EUW;Brizi092 #EUW;mat1992 #EUW;Ędørąš #EUW
 A|29921313|W|1215|Brand|18|8|11|36|75|64||0|Leader|2|Tristana;Malzahar;Brand;Talon;Twitch;Malphite;Sona;Cassiopeia;Poppy;Viego|j3pi #EUW;Filosofofo #dncia;;Freborn1 #EUW;NaksAndrers #EUW;ninjafoul #EUW;Caillouteur #SKA;Shacodedorm1R #EUW;BudyGato #9596;vyper4656 #EUW
 S|29921288|D|1789|Malzahar|16|4|7|10|50|209|56|6|Unlucky|2|Volibear;Kayn;Malzahar;Kai'Sa;Mel;Kayle;Viego;Azir;Jhin;Seraphine|j3pi #EUW;Ace #爱吃香菜;;KaleMoiLeSif #KLASS;FireChaaa #EUW;Lealgesto #EUW;GreyGooseSlayer #AP7;Gave Up on Wins #idgf;Voi #3691;UnfortunateEvent #804

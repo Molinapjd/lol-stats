@@ -9,10 +9,13 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-12-01 16:36",
+  updated: "2026-12-02 12:00",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29935913|D|1026|Annie|16|4|10|26|68|14||8|Unlucky|1|Kog'Maw;Annie;Ashe;Caitlyn;LeBlanc;Garen;Bard;Senna;Xayah;Viktor|j3pi #EUW;;DonPimPon #Espin;elquenuncahacena #EUW;ºº PRØS ºº #EUW;Bambo #EUWdd;CocaïnoRapTimo0o #EUW;BattleGhostShdw #EUW;Nurplepgm #EUW;Brawin #EUW
+N|29935891|D|1824|Miss Fortune|14|5|7|8|43|168|52|8|Downfall|3|Volibear;Nidalee;Kassadin;Miss Fortune;Ashe;Gangplank;Naafiri;Ahri;Jinx;Alistar|j3pi #EUW;VoliBearGrills  #EUW;DonPimPon #Espin;;elquenuncahacena #EUW;jeyy #jey;3Lettuce #EUW;Kryvën #666;zecorvoo #EUW;SwearShewás18 #wasnt
+N|29935852|W|1291|Galio|13|1|2|9|34|135|48|4|Average|7|Shaco;Naafiri;Hwei;Zeri;Nautilus;Volibear;Xin Zhao;Galio;Samira;Swain|grey foolbaster #8916;Raymond #6099;Lukai #369;AkumuNeebz #EUW;Blaadklarthus #Rasta;j3pi #EUW;elquenuncahacena #EUW;;DonPimPon #Espin;Rmeireles14 #8123
 N|29934502|D|1670|Vel'Koz|13|3|10|5|24|148|53|10|Downfall|2|Cho'Gath;Trundle;Vel'Koz;Kai'Sa;Miss Fortune;Kayn;Sion;Aurora;Caitlyn;Camille|j3pi #EUW;Dhib xD #EUW;;Joeker Mexicano #Yowi;Rustu #rst;Ureshii #desu;Moutals #EUW;shadowMecherebel #6805;PissamNoob #GAZA;S7NS1Z #S7N
 N|29934468|W|1930|Galio|17|3|5|13|35|196|56|4|Victor|7|Shen;Udyr;Malzahar;Tristana;Neeko;Lee Sin;Talon;Galio;Miss Fortune;Thresh|BébéSchtroumpf #1505;ArcaneStorm1 #EUW;Cosmo Schtroumpf #GRAOU;GrandSchtroumpf #MSENP;SchtroumpfVolant #RV16;j3pi #EUW;Rustu #rst;;pekk123 #EUNE;Knugg1 #EUW
 A|29934425|W|898|Anivia|16|5|8|24|63|28||8|Resilient|7|Sejuani;Miss Fortune;Jinx;Sona;Fiddlesticks;Katarina;Corki;Anivia;Sett;Malphite|Reez1201 #EUW;Kanggu #EUW;STAR1K27 #LSG;샤말로우 #한섭1;셰프 드 퀴진 #amsyk;Rustu #rst;j3pi #EUW;;Skjold #Poro;Joeker Mexicano #Yowi

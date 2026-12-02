@@ -8,10 +8,14 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-12-01 16:36",
+  updated: "2026-12-02 12:00",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29935913|D|1026|Ashe|16|7|12|24|70|39||7|Unyielding|2|Kog'Maw;Annie;Ashe;Caitlyn;LeBlanc;Garen;Bard;Senna;Xayah;Viktor|j3pi #EUW;Filosofofo #dncia;;elquenuncahacena #EUW;ºº PRØS ºº #EUW;Bambo #EUWdd;CocaïnoRapTimo0o #EUW;BattleGhostShdw #EUW;Nurplepgm #EUW;Brawin #EUW
+N|29935891|D|1824|Kassadin|16|11|5|7|60|157|71|0|Unlucky|2|Volibear;Nidalee;Kassadin;Miss Fortune;Ashe;Gangplank;Naafiri;Ahri;Jinx;Alistar|j3pi #EUW;VoliBearGrills  #EUW;;Filosofofo #dncia;elquenuncahacena #EUW;jeyy #jey;3Lettuce #EUW;Kryvën #666;zecorvoo #EUW;SwearShewás18 #wasnt
+N|29935852|W|1291|Samira|13|13|2|8|72|152|67|0|Unstoppable|8|Shaco;Naafiri;Hwei;Zeri;Nautilus;Volibear;Xin Zhao;Galio;Samira;Swain|grey foolbaster #8916;Raymond #6099;Lukai #369;AkumuNeebz #EUW;Blaadklarthus #Rasta;j3pi #EUW;elquenuncahacena #EUW;Filosofofo #dncia;;Rmeireles14 #8123
+F|29935816|W|1466|Wukong|15|6|4|11|43|182|58|4|Victor|1|Trundle;Wukong;Lux;Kog'Maw;Yuumi;Malphite;Master Yi;Ahri;Ezreal;Blitzcrank|j3pi #EUW;;elquenuncahacena #EUW;Obanaii #2612;Mitsuri #30050;Kleero #777;elpunchman #EUW;LUNINA #Прив;Yaguru808 #EUW;DorkyMittens #EUW
 A|29931827|D|1015|Orianna|16|8|8|32|98|59||0|Unlucky|7|Dr. Mundo;Gangplank;Galio;Brand;Sett;Fiddlesticks;Nidalee;Orianna;Lillia;Volibear|Nemo Hoes #EUW;theruls #EUW;Cannac #EUW;heysillybilly #EUW;Savage Akshan #Swing;alexoleao #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D;Rinmister #EUNE
 F|29931804|D|1632|Rammus|14|3|4|5|50|165|47|0|Struggle|1|Teemo;Rammus;Malzahar;Samira;Leona;Garen;Wukong;Galio;Vayne;Morgana|Yan Diomandé #Yan D;;Filosofofo #dncia;十 Ｍｅｍｅｎｔｏ Ｍｏｒｉ 十 #ぷ   十;Bl4ckRaven #9801;soIo levling #EUW;Unknown Assasin #2003;cana1234 #EUW;Virus #V1R;Hijack Sylas #EUW
 S|29931758|W|1654|Miss Fortune|14|8|7|4|34|143|43|5|Rollercoaster|8|Quinn;Evelynn;Irelia;Nilah;Lulu;Yone;Riven;Yasuo;Miss Fortune;Zyra|k1Lo #EUW;torimori #waah;DarthRevaaan #SITH;puppytamer #choke;kornik01000010 #0000;Mr Sife #1671;REMlGRATlON #RAUS;Fıstık #000;;Yan Diomandé #Yan D
