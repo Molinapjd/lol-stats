@@ -9,10 +9,11 @@ window.LOL_DATA["rustu-rst"] = {
   tag: "rst",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Rustu-rst",
-  updated: "2026-12-01 16:36",
+  updated: "2026-12-08 14:55",
   rank: { solo: "Platinum 4 · 80 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29937535|W|1287|Ezreal|18|5|10|30|63|48||8|Resilient|1|Garen;Ezreal;Lucian;Renata Glasc;Jinx;Caitlyn;Yorick;Ryze;Heimerdinger;Ashe|Josiso #Mongo;;j3pi #EUW;Blackdoglao #EUW;AllMuted49 #EUW;BABYZILLA3103 #1999;gregKiller90 #EUW;Headtourist #EUW;T0rduGenial #EUW;LookWhatICanDo #Mirox
 N|29934502|D|1670|Miss Fortune|13|5|11|16|64|37|70|5|Unlucky|4|Cho'Gath;Trundle;Vel'Koz;Kai'Sa;Miss Fortune;Kayn;Sion;Aurora;Caitlyn;Camille|j3pi #EUW;Dhib xD #EUW;Filosofofo #dncia;Joeker Mexicano #Yowi;;Ureshii #desu;Moutals #EUW;shadowMecherebel #6805;PissamNoob #GAZA;S7NS1Z #S7N
 N|29934468|W|1930|Talon|18|13|3|9|48|225|57|2|Leader|6|Shen;Udyr;Malzahar;Tristana;Neeko;Lee Sin;Talon;Galio;Miss Fortune;Thresh|BébéSchtroumpf #1505;ArcaneStorm1 #EUW;Cosmo Schtroumpf #GRAOU;GrandSchtroumpf #MSENP;SchtroumpfVolant #RV16;j3pi #EUW;;Filosofofo #dncia;pekk123 #EUNE;Knugg1 #EUW
 A|29934425|W|898|Katarina|15|20|12|18|83|22||0|Leader|5|Sejuani;Miss Fortune;Jinx;Sona;Fiddlesticks;Katarina;Corki;Anivia;Sett;Malphite|Reez1201 #EUW;Kanggu #EUW;STAR1K27 #LSG;샤말로우 #한섭1;셰프 드 퀴진 #amsyk;;j3pi #EUW;Filosofofo #dncia;Skjold #Poro;Joeker Mexicano #Yowi

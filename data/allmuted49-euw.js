@@ -9,10 +9,23 @@ window.LOL_DATA["allmuted49-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/AllMuted49-EUW",
-  updated: "2026-12-01 16:36",
+  updated: "2026-12-08 14:55",
   rank: { solo: "Platinum 2 · 42 LP" },
   names: [], champs: [], badges: [],
   raw: `
+F|29945594|D|1662|Jhin|15|4|4|12|47|194|36|4|Slow starter|8|Yone;Nidalee;Irelia;Ezreal;Lux;Zed;Sion;K'Sante;Jhin;Seraphine|LasEn2026 #gay;Piqasso #OVK;lnnocent Kitty #meow;Kitty Destr0yer #666;gusanitobailongo #sipi;Wink Pard #313;Randomplays #20018;G1gaKsante #YIELD;;msleams #EUW
+F|29944259|D|1379|Jhin|12|3|6|10|50|151|44|5|Unlucky|3|Garen;Shyvana;Blitzcrank;Jhin;Pyke;K'Sante;Rammus;Ezreal;Draven;Gragas|MR ZabZoob #EUW;Hear My Pings #EUW;Hermit Purple #0303;;PuppeElsker #Baga;Frieren #HLET1;keNoDrak #OWO;Legit Fer IV #EUW;tuomaas007 #EUW;Yuhani #LeJo
+F|29944211|D|1933|Jhin|16|13|11|10|56|218|45|4|Unlucky|8|Darius;Kha'Zix;Zed;Diana;Twisted Fate;Sett;Qiyana;Syndra;Jhin;Karma|Cyuba #EUW;Cuòwù #Traum;Rey Viego  #EUW;Rex Racer #Racer;Schnöder #Euvv;Dunk Over 9000 #EUW;of Bligh #WHR;UdoSchaefer #EUW;;Wiproso97 #EUW
+F|29943094|W|1879|Jhin|17|9|7|12|64|272|48|2|Resilient|8|Nasus;Master Yi;Malzahar;Vel'Koz;Yuumi;Darius;Lillia;Teemo;Jhin;Rakan|OmegaCane #EUW;pikatcho26 #EUWi;GMAN #med77;Cropu #EUW;Enslavement #wofae;bl00dp00per #EUW;CursedPath #EUW;Maru #Deal;;Cossoronquero #UwU
+F|29942978|W|2285|Jhin|18|13|6|3|47|296|62|3|Victor|8|Kayle;Master Yi;Akali;Vayne;Soraka;Tryndamere;Sejuani;Smolder;Jhin;Zyra|NewA Torenjk #663;Interbusfahrer #8128;NewA Chelux Hamm #NEWA;EinfachBesser #NEWA;NewA Hundesteuer #NEWA;Nerves #EUWJ;acontos #EUW;voksler #EUW;;HøyBoi #EUW
+F|29942917|D|2049|Jhin|15|2|9|3|31|277|54|9|Downfall|3|Yone;Fizz;Rumble;Jhin;Ivern;Ornn;Karthus;Taliyah;Twitch;Seraphine|Syanel34 #12345;Zakiraz #EUW;MadCap #NVM;;Solision #EUW;Mclolgubbe #7462;lolgubbe98 #EUW;lolgubbe52 #EUW;lolgubbeB #5555;Ökenräven #1377
+F|29940071|W|1703|Jhin|14|8|6|7|52|231|60|3|Leader|3|Shen;Wukong;Malzahar;Jhin;Sona;Tahm Kench;Lillia;Ezreal;Vayne;Milio|Drunk Then Dunk #EUW;DONJOHN #99999;GreenKing09 #EUW;;I love Petra #6969;Yûkine #EUW;Gambit Fate #EUW;GlenZX #EUW;shAd0wmat #EUW;Never Again #Ego
+F|29940029|W|2085|Jhin|16|7|9|9|36|219|41|6|Average|8|Jayce;Nocturne;Xerath;Ezreal;Thresh;Gragas;Naafiri;Annie;Jhin;Karma|Malka #9762;DEMON ZEUS #555;Fun8K #TwTV;Virtuoso #101;CarryM #962;jockerman125 #EUW;Tënzzz #7231;Eshei #EUW;;kude #1895
+F|29938730|D|2061|Jhin|18|20|6|10|73|284|63|0|Innocent|8|Garen;Nunu & Willump;Sett;Aphelios;Zyra;Malphite;Rammus;Mel;Jhin;Leona|IgnaciioDX #IGDX;NiblaDaReal #EUW;K4M1K4Z3 #E36;yeeaa #EUW;Êggis #EUW;j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;;elquenuncahacena #EUW
+F|29938692|D|1784|Jhin|13|2|10|7|64|211|54|9|Downfall|8|Tristana;Shyvana;Yone;Corki;Leona;Malphite;Wukong;Vel'Koz;Jhin;Senna|superfly #SPF;Kanggu #EUW;I C Yadick #bot;strunfy #EUW;Viisuall #EUW;j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;;elquenuncahacena #EUW
+A|29938652|W|1619|Shen|18|18|13|46|76|27||2|Unstoppable|4|Kayle;Hwei;Zyra;Teemo;Shen;Lux;Varus;Gnar;Azir;Syndra|j3pi #EUW;DonPimPon #Espin;elquenuncahacena #EUW;PystPokstPykst #EUW;;SchnauzBard #EUW;OIIIIII MY MANS #EUW;Ezreal irll #EUW;virJhin #3001;Riscolac #8504
+A|29937535|W|1287|Jinx|18|22|9|20|75|149||0|Late bloomer|4|Garen;Ezreal;Lucian;Renata Glasc;Jinx;Caitlyn;Yorick;Ryze;Heimerdinger;Ashe|Josiso #Mongo;Rustu #rst;j3pi #EUW;Blackdoglao #EUW;;BABYZILLA3103 #1999;gregKiller90 #EUW;Headtourist #EUW;T0rduGenial #EUW;LookWhatICanDo #Mirox
+A|29937507|D|1764|Nidalee|18|26|10|41|89|84||0|Innocent|3|Kindred;Pyke;Lillia;Nidalee;Rakan;Cho'Gath;Akali;Ambessa;Miss Fortune;Kayle|j3pi #EUW;DonPimPon #Espin;Yan Diomandé #Yan D;;Blackbouule #001;Potato Senpai #EUW;OpsIPlayWzNooBs #EUW;sojuxxi #juju;Phoenix #Umi;Moonlit Serenity #phel
 S|29928640|D|1430|Jhin|12|5|6|6|55|185|53|0|Unlucky|8|Dr. Mundo;Kayn;Zoe;Caitlyn;Lux;Pantheon;Graves;Azir;Jhin;Poppy|Jeamblitout #9934;Im Ornny #Mins;Outsider #YEP;Patrick Jane #01580;ATOMYZ #347;DeriusFrosty #Frost;ORENGUL #1010;CadDeb #EUW;;jiazy #EUW
 S|29928610|D|302|Jhin|4|1|0|1|100|48|57|0|Innocent|8|Garen;Vi;Galio;Yunara;Lulu;Shen;Rengar;Katarina;Jhin;Poppy|Jio4 #EUW;Barrigadas #EUW;Bornagain012 #3518;Gumamushi #Dekan;ren #l0ck;EzTaker #69420;The Adrasil #EUW;megaskici #6776;;jiazy #EUW
 A|29925806|W|1380|Draven|18|21|13|33|60|58||2|Victor|9|Sion;Maokai;Fiddlesticks;Malphite;Zaahen;Mordekaiser;Teemo;Master Yi;Kog'Maw;Draven|systox #EUW;HyèneVegan #EUW;BoeufVegan #AIX;alexisayko #EUW;Devvz #2050;Der Hüpfburgmann #EUW;j3pi #EUW;DonPimPon #Espin;Yan Diomandé #Yan D;

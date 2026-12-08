@@ -8,10 +8,15 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-12-02 12:00",
+  updated: "2026-12-08 14:55",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+F|29938730|D|2061|Rammus|17|6|6|16|54|197|51|3|Unlucky|6|Garen;Nunu & Willump;Sett;Aphelios;Zyra;Malphite;Rammus;Mel;Jhin;Leona|IgnaciioDX #IGDX;NiblaDaReal #EUW;K4M1K4Z3 #E36;yeeaa #EUW;Êggis #EUW;j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;elquenuncahacena #EUW
+F|29938692|D|1784|Wukong|15|4|6|6|71|208|45|0|Unyielding|6|Tristana;Shyvana;Yone;Corki;Leona;Malphite;Wukong;Vel'Koz;Jhin;Senna|superfly #SPF;Kanggu #EUW;I C Yadick #bot;strunfy #EUW;Viisuall #EUW;j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;elquenuncahacena #EUW
+A|29938652|W|1619|Hwei|18|15|18|44|70|48||4|Late bloomer|1|Kayle;Hwei;Zyra;Teemo;Shen;Lux;Varus;Gnar;Azir;Syndra|j3pi #EUW;;elquenuncahacena #EUW;PystPokstPykst #EUW;AllMuted49 #EUW;SchnauzBard #EUW;OIIIIII MY MANS #EUW;Ezreal irll #EUW;virJhin #3001;Riscolac #8504
+A|29937507|D|1764|Pyke|18|10|17|28|51|30||10|Unyielding|1|Kindred;Pyke;Lillia;Nidalee;Rakan;Cho'Gath;Akali;Ambessa;Miss Fortune;Kayle|j3pi #EUW;;Yan Diomandé #Yan D;AllMuted49 #EUW;Blackbouule #001;Potato Senpai #EUW;OpsIPlayWzNooBs #EUW;sojuxxi #juju;Phoenix #Umi;Moonlit Serenity #phel
+F|29937473|W|1846|Diana|17|11|2|7|36|202|74|3|Leader|2|Cho'Gath;Dr. Mundo;Diana;Urgot;Zilean;Mordekaiser;Graves;Lux;Vayne;Skarner|j3pi #EUW;Yan Diomandé #Yan D;;Lavrador #1111;SingedMain #6977;wineberry gold #screw;Big Musa #SMS;Imartistila #3430;hope to die #9841;kingcoconut #3916
 A|29935913|D|1026|Ashe|16|7|12|24|70|39||7|Unyielding|2|Kog'Maw;Annie;Ashe;Caitlyn;LeBlanc;Garen;Bard;Senna;Xayah;Viktor|j3pi #EUW;Filosofofo #dncia;;elquenuncahacena #EUW;ºº PRØS ºº #EUW;Bambo #EUWdd;CocaïnoRapTimo0o #EUW;BattleGhostShdw #EUW;Nurplepgm #EUW;Brawin #EUW
 N|29935891|D|1824|Kassadin|16|11|5|7|60|157|71|0|Unlucky|2|Volibear;Nidalee;Kassadin;Miss Fortune;Ashe;Gangplank;Naafiri;Ahri;Jinx;Alistar|j3pi #EUW;VoliBearGrills  #EUW;;Filosofofo #dncia;elquenuncahacena #EUW;jeyy #jey;3Lettuce #EUW;Kryvën #666;zecorvoo #EUW;SwearShewás18 #wasnt
 N|29935852|W|1291|Samira|13|13|2|8|72|152|67|0|Unstoppable|8|Shaco;Naafiri;Hwei;Zeri;Nautilus;Volibear;Xin Zhao;Galio;Samira;Swain|grey foolbaster #8916;Raymond #6099;Lukai #369;AkumuNeebz #EUW;Blaadklarthus #Rasta;j3pi #EUW;elquenuncahacena #EUW;Filosofofo #dncia;;Rmeireles14 #8123

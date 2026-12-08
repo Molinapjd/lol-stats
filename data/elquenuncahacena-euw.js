@@ -9,10 +9,18 @@ window.LOL_DATA["elquenuncahacena-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/elquenuncahacena-EUW",
-  updated: "2026-12-02 12:00",
+  updated: "2026-12-08 14:55",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29941831|W|1449|Twitch|18|13|18|29|71|68||6|Resilient|7|Ziggs;Sejuani;Lucian;Soraka;Cho'Gath;Jax;Morgana;Twitch;Lulu;Veigar|Morrdecai #EUW;LuukStarNL #EUW;ZÉDDD #ehehe;iliatopuria #model;masterveig #3063;j3pi #EUW;Filosofofo #dncia;;MobileWard #6666;Rojalis #944
+F|29941803|D|1971|Senna|17|6|7|17|64|200|37|0|Average|3|Tristana;Graves;Vel'Koz;Senna;Tahm Kench;Volibear;Master Yi;Ahri;Zeri;Shaco|GarDex03 #RU1;drbtha lrissouli #EUW;Filosofofo #dncia;;j3pi #EUW;Seiblow #EUW;Mickalino #9669;Willy1389 #6767;jaimelesp0mmes #2051;DaDaKom #EUW
+F|29941744|D|2344|Xin Zhao|17|7|12|24|69|180|66|4|Unlucky|6|Tahm Kench;Warwick;Locke;Miss Fortune;Nautilus;Malphite;Xin Zhao;Vel'Koz;Vayne;Lux|Thai #9999;SmellyPant #0000;Neptu #1807;I Rxxcx #4975;Elsa Tisfy3r #EUW;j3pi #EUW;;Filosofofo #dncia;DaywalkerBR #EUW;RoterZipfel #EUW
+F|29941697|R|74|Quinn|1|0|0|0|0|0||0||6|Nasus;Cho'Gath;Mel;Jinx;Nautilus;Garen;Quinn;Vel'Koz;Ashe;Bard|MinisterOfFarmer #CByDe;Fl0wZ #EIER;Steuerfahnder #7690;Shadow Elite 13 #EUW;quikook #EUW;j3pi #EUW;;Filosofofo #dncia;Zachronium #EUW;NibblingMonkey #GAP
+S|29941272|D|1848|Dr. Mundo|15|7|7|13|61|126|41|0|Unlucky|6|Mordekaiser;Wukong;Orianna;Yunara;Lulu;Sett;Dr. Mundo;Veigar;Twitch;Malphite|WhyRhylote #EUW;wolf0420 #EUW;Stakata #6754;MartoDiff #FF15;Secretman #EUW;NAKANO NINO #Manji;;Tax Diff #IRS;Venom404 #RAT;j3pi #EUW
+F|29938730|D|2061|Leona|15|3|5|22|61|19|65|2|Unlucky|9|Garen;Nunu & Willump;Sett;Aphelios;Zyra;Malphite;Rammus;Mel;Jhin;Leona|IgnaciioDX #IGDX;NiblaDaReal #EUW;K4M1K4Z3 #E36;yeeaa #EUW;Êggis #EUW;j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;AllMuted49 #EUW;
+F|29938692|D|1784|Senna|13|5|8|7|86|32|47|6|Unyielding|9|Tristana;Shyvana;Yone;Corki;Leona;Malphite;Wukong;Vel'Koz;Jhin;Senna|superfly #SPF;Kanggu #EUW;I C Yadick #bot;strunfy #EUW;Viisuall #EUW;j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;AllMuted49 #EUW;
+A|29938652|W|1619|Zyra|18|18|6|41|70|99||0|Unstoppable|2|Kayle;Hwei;Zyra;Teemo;Shen;Lux;Varus;Gnar;Azir;Syndra|j3pi #EUW;DonPimPon #Espin;;PystPokstPykst #EUW;AllMuted49 #EUW;SchnauzBard #EUW;OIIIIII MY MANS #EUW;Ezreal irll #EUW;virJhin #3001;Riscolac #8504
 A|29936099|W|1217|Malphite|18|10|13|31|80|22||2|Late bloomer|4|Yunara;Renekton;Kai'Sa;Sivir;Malphite;Brand;Kennen;Viego;Corki;Thresh|LAL FabiNeo #EUW;Rizec #EUW;Aion Winter #EUW;j3pi #EUW;;RazDark #EUW;Barungatunga #EUW;FonsyTheFloyd #EUW;hbib chikh #EUW;Cyclops19 #FAR
 S|29936075|W|2014|Xin Zhao|18|12|5|16|62|255|47|0|Leader|1|Malphite;Xin Zhao;Veigar;Brand;Senna;Gangplank;Viego;Sylas;Smolder;Soraka|j3pi #EUW;;MahiLovni #PQTG;YiInvadeLvl2 #lvl2;TheCancer #699;FUGU POG AIM #VAMOS;dv9 #0000;eversince #7044;12secondes #300;pet girl #uwu
 A|29935913|D|1026|Caitlyn|16|6|9|17|52|70||9|Unyielding|3|Kog'Maw;Annie;Ashe;Caitlyn;LeBlanc;Garen;Bard;Senna;Xayah;Viktor|j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;;ºº PRØS ºº #EUW;Bambo #EUWdd;CocaïnoRapTimo0o #EUW;BattleGhostShdw #EUW;Nurplepgm #EUW;Brawin #EUW

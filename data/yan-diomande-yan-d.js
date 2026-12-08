@@ -9,10 +9,12 @@ window.LOL_DATA["yan-diomande-yan-d"] = {
   tag: "Yan D",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Yan%20Diomand%C3%A9-Yan%20D",
-  updated: "2026-12-01 16:36",
+  updated: "2026-12-08 14:55",
   rank: { solo: "Gold 3 · 86 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29937507|D|1764|Lillia|18|9|19|43|69|42||7|Unyielding|2|Kindred;Pyke;Lillia;Nidalee;Rakan;Cho'Gath;Akali;Ambessa;Miss Fortune;Kayle|j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;Blackbouule #001;Potato Senpai #EUW;OpsIPlayWzNooBs #EUW;sojuxxi #juju;Phoenix #Umi;Moonlit Serenity #phel
+F|29937473|W|1846|Dr. Mundo|17|8|3|8|32|201|64|4|Victor|1|Cho'Gath;Dr. Mundo;Diana;Urgot;Zilean;Mordekaiser;Graves;Lux;Vayne;Skarner|j3pi #EUW;;DonPimPon #Espin;Lavrador #1111;SingedMain #6977;wineberry gold #screw;Big Musa #SMS;Imartistila #3430;hope to die #9841;kingcoconut #3916
 A|29933114|D|1428|Bard|18|11|15|36|77|41||8|Downfall|7|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;Filosofofo #dncia;;Endermangue #EUW;Joeker Mexicano #Yowi
 N|29933084|D|1821|Diana|16|9|6|5|70|189|55|0|Unlucky|2|Fiddlesticks;Viego;Diana;Miss Fortune;Thresh;Fiora;Ambessa;Viktor;Malzahar;Zoe|snomek #CWL;Joeker Mexicano #Yowi;;Filosofofo #dncia;j3pi #EUW;Bydouille #0701;Rohel84 #66666;SanDSpearR #00000;Pirata30 #469;TwinkDiff #2006
 N|29933047|D|1552|Quinn|17|17|7|7|71|150|70|0|Unlucky|5|Jayce;Nocturne;Tahm Kench;Kog'Maw;Lux;Quinn;Briar;Galio;Miss Fortune;Amumu|Pigsy #XluvL;woutike #EUW;nedEO #EUW;Linkjc07 #MIMIC;Mhaide #IRON4;;Joeker Mexicano #Yowi;Filosofofo #dncia;j3pi #EUW;IsiisTheQeenツ #XOXO

@@ -9,10 +9,20 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-12-02 12:00",
+  updated: "2026-12-08 14:55",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29941831|W|1449|Morgana|18|3|17|32|59|24||9|Struggle|6|Ziggs;Sejuani;Lucian;Soraka;Cho'Gath;Jax;Morgana;Twitch;Lulu;Veigar|Morrdecai #EUW;LuukStarNL #EUW;ZÉDDD #ehehe;iliatopuria #model;masterveig #3063;j3pi #EUW;;elquenuncahacena #EUW;MobileWard #6666;Rojalis #944
+F|29941803|D|1971|Vel'Koz|16|8|13|4|33|179|42|10|Unyielding|2|Tristana;Graves;Vel'Koz;Senna;Tahm Kench;Volibear;Master Yi;Ahri;Zeri;Shaco|GarDex03 #RU1;drbtha lrissouli #EUW;;elquenuncahacena #EUW;j3pi #EUW;Seiblow #EUW;Mickalino #9669;Willy1389 #6767;jaimelesp0mmes #2051;DaDaKom #EUW
+F|29941744|D|2344|Vel'Koz|17|11|12|6|38|176|43|8|Struggle|7|Tahm Kench;Warwick;Locke;Miss Fortune;Nautilus;Malphite;Xin Zhao;Vel'Koz;Vayne;Lux|Thai #9999;SmellyPant #0000;Neptu #1807;I Rxxcx #4975;Elsa Tisfy3r #EUW;j3pi #EUW;elquenuncahacena #EUW;;DaywalkerBR #EUW;RoterZipfel #EUW
+F|29941697|R|74|Vel'Koz|1|0|0|0|0|1||0||7|Nasus;Cho'Gath;Mel;Jinx;Nautilus;Garen;Quinn;Vel'Koz;Ashe;Bard|MinisterOfFarmer #CByDe;Fl0wZ #EIER;Steuerfahnder #7690;Shadow Elite 13 #EUW;quikook #EUW;j3pi #EUW;elquenuncahacena #EUW;;Zachronium #EUW;NibblingMonkey #GAP
+A|29941629|D|1405|Ezreal|18|3|12|25|47|21||10|Struggle|6|Viego;Lillia;Singed;Sejuani;Zyra;Sivir;Ezreal;Jayce;Zed;Mel|neko0 neko nya #EUW;Flex Ludor #EUW;Beinsanity #EUW;my home Istanbul #EUW;beerserkr #EUW;j3pi #EUW;;2Impact #EUW;MayonezL #plouc;tempgozrsczzcaik #EUW
+S|29941603|D|973|Mel|10|2|6|1|27|94|32|9|Struggle|2|Volibear;Nasus;Mel;Ezreal;Nami;Garen;Amumu;Sylas;Miss Fortune;Brand|j3pi #EUW;MasterOtonoogway #EUW;;Katarinarabe #sbr;Sebblex #161;Raiqko #EUW;Sevost #EUW;Tetsuya #knb00;Shiroe kirigaya #EUW;Isatis #9070
+A|29941577|W|1198|Karma|18|11|10|25|65|23||9|Average|6|Nami;Aurelion Sol;Kai'Sa;Corki;Quinn;Alistar;Karma;Jayce;Miss Fortune;Kayn|Icepolar #EUW;Park3r L3wis #EUW;RisingDust #RED1;Specukas #LOL;AlbertMM98 #EUW;j3pi #EUW;;MrBigbee #EUW;MangoTFT #1006;Motorolla #RFT
+A|29938761|W|1131|Mordekaiser|16|5|14|15|42|24||10|Struggle|3|Ashe;Twisted Fate;Senna;Mordekaiser;Rammus;Zilean;Warwick;Miss Fortune;Brand;Vex|Josiso #Mongo;Grandpa Zilean #Time;j3pi #EUW;;Saioneibonia #EUW;PsychoRob #EUW;SHUR4 GOZEN #6618;Stykmoo #EUW;foker323 #EUW;Nakashih #EUW
+F|29938730|D|2061|Mel|18|10|9|7|41|238|51|5|Average|7|Garen;Nunu & Willump;Sett;Aphelios;Zyra;Malphite;Rammus;Mel;Jhin;Leona|IgnaciioDX #IGDX;NiblaDaReal #EUW;K4M1K4Z3 #E36;yeeaa #EUW;Êggis #EUW;j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;elquenuncahacena #EUW
+F|29938692|D|1784|Vel'Koz|15|2|9|3|36|191|28|10|Struggle|7|Tristana;Shyvana;Yone;Corki;Leona;Malphite;Wukong;Vel'Koz;Jhin;Senna|superfly #SPF;Kanggu #EUW;I C Yadick #bot;strunfy #EUW;Viisuall #EUW;j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;elquenuncahacena #EUW
 A|29935913|D|1026|Annie|16|4|10|26|68|14||8|Unlucky|1|Kog'Maw;Annie;Ashe;Caitlyn;LeBlanc;Garen;Bard;Senna;Xayah;Viktor|j3pi #EUW;;DonPimPon #Espin;elquenuncahacena #EUW;ºº PRØS ºº #EUW;Bambo #EUWdd;CocaïnoRapTimo0o #EUW;BattleGhostShdw #EUW;Nurplepgm #EUW;Brawin #EUW
 N|29935891|D|1824|Miss Fortune|14|5|7|8|43|168|52|8|Downfall|3|Volibear;Nidalee;Kassadin;Miss Fortune;Ashe;Gangplank;Naafiri;Ahri;Jinx;Alistar|j3pi #EUW;VoliBearGrills  #EUW;DonPimPon #Espin;;elquenuncahacena #EUW;jeyy #jey;3Lettuce #EUW;Kryvën #666;zecorvoo #EUW;SwearShewás18 #wasnt
 N|29935852|W|1291|Galio|13|1|2|9|34|135|48|4|Average|7|Shaco;Naafiri;Hwei;Zeri;Nautilus;Volibear;Xin Zhao;Galio;Samira;Swain|grey foolbaster #8916;Raymond #6099;Lukai #369;AkumuNeebz #EUW;Blaadklarthus #Rasta;j3pi #EUW;elquenuncahacena #EUW;;DonPimPon #Espin;Rmeireles14 #8123
