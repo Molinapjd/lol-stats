@@ -8,10 +8,15 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-12-08 14:55",
+  updated: "2026-12-09 12:00",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+A|29946041|D|1619|Senna|18|10|17|34|83|84||7|Struggle|2|Sett;Kayle;Senna;Azir;Karma;Veigar;Yunara;Taliyah;Nidalee;Yuumi|j3pi #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D;AllMuted49 #EUW;Surfyx #EUW;EVOL KISUM #EUW;Nuhat #EUW;thiemk49 #EUW;CyborgGoblin #EUW
+F|29946006|W|2029|Amumu|17|2|5|15|45|230|56|4|Victor|1|Malphite;Amumu;Mel;Jhin;Nautilus;Gwen;Qiyana;Syndra;Akshan;Karma|j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;Yan Diomandé #Yan D;No More Aatrox #アカリ;Fambeagle #EUW;ballantines #愛12a淫;rogue #koyun;캐서린 페트로바 #tvd
+F|29945959|W|1718|Wukong|16|9|8|19|62|183|59|3|Unstoppable|1|Trundle;Wukong;Vel'Koz;Jhin;Braum;Tahm Kench;Morgana;Galio;Yunara;Nautilus|j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;Yan Diomandé #Yan D;Maulwurfshnüfler #EUW00;lolly60 #EUW;Lesizired #EUW;Big Daddy #040;NotRustyy #3496
+A|29945912|D|977|Mel|14|9|9|8|59|36||8|Downfall|8|Fiddlesticks;Darius;Syndra;Master Yi;Lucian;Swain;Miss Fortune;Ashe;Mel;Caitlyn|CJ Entus Shynobi #PAX;Woskis789 #789;Aybara #EUW;zulu1512 #EUW;3mo #8514;Ctrl1 #EUW;j3pi #EUW;Filosofofo #dncia;;AllMuted49 #EUW
+A|29945886|W|977|Nautilus|18|4|9|50|78|15||2|Unstoppable|0|Nautilus;Talon;Jhin;Shen;Ziggs;Janna;Mel;Hecarim;Jarvan IV;Kassadin|;CHNΣΞΞΛΞRY #EUW;Spicy Cactus #EUW;AllMuted49 #EUW;Lenn #LANZE;ZERO REMORDS #MALAD;krischy #EUW;Doatargus #EUW;Best Trundle EUW #123;333 #szn
 F|29938730|D|2061|Rammus|17|6|6|16|54|197|51|3|Unlucky|6|Garen;Nunu & Willump;Sett;Aphelios;Zyra;Malphite;Rammus;Mel;Jhin;Leona|IgnaciioDX #IGDX;NiblaDaReal #EUW;K4M1K4Z3 #E36;yeeaa #EUW;Êggis #EUW;j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;elquenuncahacena #EUW
 F|29938692|D|1784|Wukong|15|4|6|6|71|208|45|0|Unyielding|6|Tristana;Shyvana;Yone;Corki;Leona;Malphite;Wukong;Vel'Koz;Jhin;Senna|superfly #SPF;Kanggu #EUW;I C Yadick #bot;strunfy #EUW;Viisuall #EUW;j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;elquenuncahacena #EUW
 A|29938652|W|1619|Hwei|18|15|18|44|70|48||4|Late bloomer|1|Kayle;Hwei;Zyra;Teemo;Shen;Lux;Varus;Gnar;Azir;Syndra|j3pi #EUW;;elquenuncahacena #EUW;PystPokstPykst #EUW;AllMuted49 #EUW;SchnauzBard #EUW;OIIIIII MY MANS #EUW;Ezreal irll #EUW;virJhin #3001;Riscolac #8504

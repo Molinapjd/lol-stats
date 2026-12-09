@@ -9,10 +9,13 @@ window.LOL_DATA["yan-diomande-yan-d"] = {
   tag: "Yan D",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Yan%20Diomand%C3%A9-Yan%20D",
-  updated: "2026-12-08 14:55",
+  updated: "2026-12-09 12:00",
   rank: { solo: "Gold 3 · 86 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29946041|D|1619|Azir|18|18|21|19|70|87||8|Struggle|3|Sett;Kayle;Senna;Azir;Karma;Veigar;Yunara;Taliyah;Nidalee;Yuumi|j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;;AllMuted49 #EUW;Surfyx #EUW;EVOL KISUM #EUW;Nuhat #EUW;thiemk49 #EUW;CyborgGoblin #EUW
+F|29946006|W|2029|Nautilus|15|1|2|22|61|36|64|2|Victor|4|Malphite;Amumu;Mel;Jhin;Nautilus;Gwen;Qiyana;Syndra;Akshan;Karma|j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;AllMuted49 #EUW;;No More Aatrox #アカリ;Fambeagle #EUW;ballantines #愛12a淫;rogue #koyun;캐서린 페트로바 #tvd
+F|29945959|W|1718|Braum|13|0|8|32|71|19|61|2|Unstoppable|4|Trundle;Wukong;Vel'Koz;Jhin;Braum;Tahm Kench;Morgana;Galio;Yunara;Nautilus|j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;AllMuted49 #EUW;;Maulwurfshnüfler #EUW00;lolly60 #EUW;Lesizired #EUW;Big Daddy #040;NotRustyy #3496
 A|29937507|D|1764|Lillia|18|9|19|43|69|42||7|Unyielding|2|Kindred;Pyke;Lillia;Nidalee;Rakan;Cho'Gath;Akali;Ambessa;Miss Fortune;Kayle|j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;Blackbouule #001;Potato Senpai #EUW;OpsIPlayWzNooBs #EUW;sojuxxi #juju;Phoenix #Umi;Moonlit Serenity #phel
 F|29937473|W|1846|Dr. Mundo|17|8|3|8|32|201|64|4|Victor|1|Cho'Gath;Dr. Mundo;Diana;Urgot;Zilean;Mordekaiser;Graves;Lux;Vayne;Skarner|j3pi #EUW;;DonPimPon #Espin;Lavrador #1111;SingedMain #6977;wineberry gold #screw;Big Musa #SMS;Imartistila #3430;hope to die #9841;kingcoconut #3916
 A|29933114|D|1428|Bard|18|11|15|36|77|41||8|Downfall|7|Twitch;Ezreal;Nasus;Pyke;Orianna;Gragas;Ziggs;Bard;Shen;Senna|xrbite #EUW;UnionJack666 #EUW;Wurstkommode #EUW;EffectHQED #EUW;sHs #3820;j3pi #EUW;Filosofofo #dncia;;Endermangue #EUW;Joeker Mexicano #Yowi

@@ -9,10 +9,16 @@ window.LOL_DATA["allmuted49-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/AllMuted49-EUW",
-  updated: "2026-12-08 14:55",
+  updated: "2026-12-09 12:00",
   rank: { solo: "Platinum 2 · 42 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29946041|D|1619|Karma|18|15|11|27|79|52||0|Unlucky|4|Sett;Kayle;Senna;Azir;Karma;Veigar;Yunara;Taliyah;Nidalee;Yuumi|j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;Yan Diomandé #Yan D;;Surfyx #EUW;EVOL KISUM #EUW;Nuhat #EUW;thiemk49 #EUW;CyborgGoblin #EUW
+F|29946006|W|2029|Jhin|18|19|5|10|76|287|71|0|Unstoppable|3|Malphite;Amumu;Mel;Jhin;Nautilus;Gwen;Qiyana;Syndra;Akshan;Karma|j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;;Yan Diomandé #Yan D;No More Aatrox #アカリ;Fambeagle #EUW;ballantines #愛12a淫;rogue #koyun;캐서린 페트로바 #tvd
+F|29945959|W|1718|Jhin|17|25|4|9|76|260|54|0|Unstoppable|3|Trundle;Wukong;Vel'Koz;Jhin;Braum;Tahm Kench;Morgana;Galio;Yunara;Nautilus|j3pi #EUW;DonPimPon #Espin;Filosofofo #dncia;;Yan Diomandé #Yan D;Maulwurfshnüfler #EUW00;lolly60 #EUW;Lesizired #EUW;Big Daddy #040;NotRustyy #3496
+A|29945912|D|977|Caitlyn|14|9|8|10|66|83||6|Unlucky|9|Fiddlesticks;Darius;Syndra;Master Yi;Lucian;Swain;Miss Fortune;Ashe;Mel;Caitlyn|CJ Entus Shynobi #PAX;Woskis789 #789;Aybara #EUW;zulu1512 #EUW;3mo #8514;Ctrl1 #EUW;j3pi #EUW;Filosofofo #dncia;DonPimPon #Espin;
+A|29945886|W|977|Shen|18|17|7|41|84|30||0|Unstoppable|3|Nautilus;Talon;Jhin;Shen;Ziggs;Janna;Mel;Hecarim;Jarvan IV;Kassadin|DonPimPon #Espin;CHNΣΞΞΛΞRY #EUW;Spicy Cactus #EUW;;Lenn #LANZE;ZERO REMORDS #MALAD;krischy #EUW;Doatargus #EUW;Best Trundle EUW #123;333 #szn
+F|29945772|D|2010|Jhin|16|3|6|3|33|238|54|9|Struggle|8|Singed;Dr. Mundo;Yasuo;Ezreal;Bard;Kai'Sa;Lillia;Irelia;Jhin;Xerath|crazybench123 #EUW;Willinavi #WwW;Willipyun #WwW;extremespud #EUW;Firthy #EUW;Irelia f0rever #EUW;Bandix #SGE;marmoush #om7;;Bruno Zz #EUW
 F|29945594|D|1662|Jhin|15|4|4|12|47|194|36|4|Slow starter|8|Yone;Nidalee;Irelia;Ezreal;Lux;Zed;Sion;K'Sante;Jhin;Seraphine|LasEn2026 #gay;Piqasso #OVK;lnnocent Kitty #meow;Kitty Destr0yer #666;gusanitobailongo #sipi;Wink Pard #313;Randomplays #20018;G1gaKsante #YIELD;;msleams #EUW
 F|29944259|D|1379|Jhin|12|3|6|10|50|151|44|5|Unlucky|3|Garen;Shyvana;Blitzcrank;Jhin;Pyke;K'Sante;Rammus;Ezreal;Draven;Gragas|MR ZabZoob #EUW;Hear My Pings #EUW;Hermit Purple #0303;;PuppeElsker #Baga;Frieren #HLET1;keNoDrak #OWO;Legit Fer IV #EUW;tuomaas007 #EUW;Yuhani #LeJo
 F|29944211|D|1933|Jhin|16|13|11|10|56|218|45|4|Unlucky|8|Darius;Kha'Zix;Zed;Diana;Twisted Fate;Sett;Qiyana;Syndra;Jhin;Karma|Cyuba #EUW;Cuòwù #Traum;Rey Viego  #EUW;Rex Racer #Racer;Schnöder #Euvv;Dunk Over 9000 #EUW;of Bligh #WHR;UdoSchaefer #EUW;;Wiproso97 #EUW

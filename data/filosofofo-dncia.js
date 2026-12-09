@@ -9,10 +9,14 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-12-08 14:55",
+  updated: "2026-12-09 12:00",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29946041|D|1619|Kayle|18|4|19|33|70|78||9|Struggle|1|Sett;Kayle;Senna;Azir;Karma;Veigar;Yunara;Taliyah;Nidalee;Yuumi|j3pi #EUW;;DonPimPon #Espin;Yan Diomandé #Yan D;AllMuted49 #EUW;Surfyx #EUW;EVOL KISUM #EUW;Nuhat #EUW;thiemk49 #EUW;CyborgGoblin #EUW
+F|29946006|W|2029|Mel|17|7|8|3|26|254|51|7|Resilient|2|Malphite;Amumu;Mel;Jhin;Nautilus;Gwen;Qiyana;Syndra;Akshan;Karma|j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;Yan Diomandé #Yan D;No More Aatrox #アカリ;Fambeagle #EUW;ballantines #愛12a淫;rogue #koyun;캐서린 페트로바 #tvd
+F|29945959|W|1718|Vel'Koz|15|7|3|11|40|135|47|4|Average|2|Trundle;Wukong;Vel'Koz;Jhin;Braum;Tahm Kench;Morgana;Galio;Yunara;Nautilus|j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;Yan Diomandé #Yan D;Maulwurfshnüfler #EUW00;lolly60 #EUW;Lesizired #EUW;Big Daddy #040;NotRustyy #3496
+A|29945912|D|977|Ashe|15|3|8|19|76|25||0|Unlucky|7|Fiddlesticks;Darius;Syndra;Master Yi;Lucian;Swain;Miss Fortune;Ashe;Mel;Caitlyn|CJ Entus Shynobi #PAX;Woskis789 #789;Aybara #EUW;zulu1512 #EUW;3mo #8514;Ctrl1 #EUW;j3pi #EUW;;DonPimPon #Espin;AllMuted49 #EUW
 A|29941831|W|1449|Morgana|18|3|17|32|59|24||9|Struggle|6|Ziggs;Sejuani;Lucian;Soraka;Cho'Gath;Jax;Morgana;Twitch;Lulu;Veigar|Morrdecai #EUW;LuukStarNL #EUW;ZÉDDD #ehehe;iliatopuria #model;masterveig #3063;j3pi #EUW;;elquenuncahacena #EUW;MobileWard #6666;Rojalis #944
 F|29941803|D|1971|Vel'Koz|16|8|13|4|33|179|42|10|Unyielding|2|Tristana;Graves;Vel'Koz;Senna;Tahm Kench;Volibear;Master Yi;Ahri;Zeri;Shaco|GarDex03 #RU1;drbtha lrissouli #EUW;;elquenuncahacena #EUW;j3pi #EUW;Seiblow #EUW;Mickalino #9669;Willy1389 #6767;jaimelesp0mmes #2051;DaDaKom #EUW
 F|29941744|D|2344|Vel'Koz|17|11|12|6|38|176|43|8|Struggle|7|Tahm Kench;Warwick;Locke;Miss Fortune;Nautilus;Malphite;Xin Zhao;Vel'Koz;Vayne;Lux|Thai #9999;SmellyPant #0000;Neptu #1807;I Rxxcx #4975;Elsa Tisfy3r #EUW;j3pi #EUW;elquenuncahacena #EUW;;DaywalkerBR #EUW;RoterZipfel #EUW
