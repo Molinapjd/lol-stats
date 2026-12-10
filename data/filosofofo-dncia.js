@@ -9,10 +9,11 @@ window.LOL_DATA["filosofofo-dncia"] = {
   tag: "dncia",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Filosofofo-dncia",
-  updated: "2026-12-09 12:00",
+  updated: "2026-12-10 16:26",
   rank: { solo: "Bronze 3 · 61 LP" },
   names: [], champs: [], badges: [],
   raw: `
+A|29947365|D|1198|Kennen|18|7|15|29|67|34||8|Unyielding|7|Garen;Anivia;Ziggs;Kled;Darius;Shyvana;Corki;Kennen;Nasus;Fizz|qG Velderwtjes #EUW;A Supermodel #EUW;Mommet61 #EUW;overjoyedjordi #EUW;xXShadeshooterXx #EUW;GNinoow #EUW;j3pi #EUW;;GG ImPro #EUW;Fils de M Krabs #Bob
 A|29946041|D|1619|Kayle|18|4|19|33|70|78||9|Struggle|1|Sett;Kayle;Senna;Azir;Karma;Veigar;Yunara;Taliyah;Nidalee;Yuumi|j3pi #EUW;;DonPimPon #Espin;Yan Diomandé #Yan D;AllMuted49 #EUW;Surfyx #EUW;EVOL KISUM #EUW;Nuhat #EUW;thiemk49 #EUW;CyborgGoblin #EUW
 F|29946006|W|2029|Mel|17|7|8|3|26|254|51|7|Resilient|2|Malphite;Amumu;Mel;Jhin;Nautilus;Gwen;Qiyana;Syndra;Akshan;Karma|j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;Yan Diomandé #Yan D;No More Aatrox #アカリ;Fambeagle #EUW;ballantines #愛12a淫;rogue #koyun;캐서린 페트로바 #tvd
 F|29945959|W|1718|Vel'Koz|15|7|3|11|40|135|47|4|Average|2|Trundle;Wukong;Vel'Koz;Jhin;Braum;Tahm Kench;Morgana;Galio;Yunara;Nautilus|j3pi #EUW;DonPimPon #Espin;;AllMuted49 #EUW;Yan Diomandé #Yan D;Maulwurfshnüfler #EUW00;lolly60 #EUW;Lesizired #EUW;Big Daddy #040;NotRustyy #3496

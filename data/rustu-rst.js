@@ -9,7 +9,7 @@ window.LOL_DATA["rustu-rst"] = {
   tag: "rst",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Rustu-rst",
-  updated: "2026-12-08 14:55",
+  updated: "2026-12-10 16:26",
   rank: { solo: "Platinum 4 · 80 LP" },
   names: [], champs: [], badges: [],
   raw: `

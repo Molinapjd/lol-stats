@@ -9,10 +9,13 @@ window.LOL_DATA["elquenuncahacena-euw"] = {
   tag: "EUW",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/elquenuncahacena-EUW",
-  updated: "2026-12-08 14:55",
+  updated: "2026-12-10 16:26",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+S|29947341|D|1955|Jinx|15|4|8|10|34|203|37|6|Average|8|Kayle;Lillia;Ekko;Miss Fortune;Thresh;Taric;Yorick;Ezreal;Jinx;Cho'Gath|DutrohnLaron #34553;parteabuelas57 #SMDZZ;MLCH Theodorant #MLCH;NinoSupremacy #777;elpoyo #8839;Thorrex #EUW;assassino24 #EUW;Frowsy #lol;;j3pi #EUW
+S|29947302|R|76|Miss Fortune|1|1|0|1|100|4||0||8|Volibear;Briar;Veigar;Jinx;Tahm Kench;K'Sante;Vi;Ahri;Miss Fortune;Thresh|Antooo5649 #2062;Josete07 #EUW;luakashallo #EUW;Skeale #9090;Yodafaya93 #EUW;OMEGAleo #EUW;HagridEnVélo #EUW;Boynaboy #12345;;j3pi #EUW
+S|29947281|W|1818|Dr. Mundo|16|5|4|10|47|192|55|5|Victor|6|Gwen;Yone;Akali;Kai'Sa;Leona;Malphite;Dr. Mundo;Naafiri;Samira;Morgana|trefle #UwU;slayz #2500;VeQuHiMaHe #2111;MarwyJhonny #EUW;Amser #EUW;j3pi #EUW;;Xsdq #EUW;10PATCH #0LP;djalminha8 #EUW
 A|29941831|W|1449|Twitch|18|13|18|29|71|68||6|Resilient|7|Ziggs;Sejuani;Lucian;Soraka;Cho'Gath;Jax;Morgana;Twitch;Lulu;Veigar|Morrdecai #EUW;LuukStarNL #EUW;ZÉDDD #ehehe;iliatopuria #model;masterveig #3063;j3pi #EUW;Filosofofo #dncia;;MobileWard #6666;Rojalis #944
 F|29941803|D|1971|Senna|17|6|7|17|64|200|37|0|Average|3|Tristana;Graves;Vel'Koz;Senna;Tahm Kench;Volibear;Master Yi;Ahri;Zeri;Shaco|GarDex03 #RU1;drbtha lrissouli #EUW;Filosofofo #dncia;;j3pi #EUW;Seiblow #EUW;Mickalino #9669;Willy1389 #6767;jaimelesp0mmes #2051;DaDaKom #EUW
 F|29941744|D|2344|Xin Zhao|17|7|12|24|69|180|66|4|Unlucky|6|Tahm Kench;Warwick;Locke;Miss Fortune;Nautilus;Malphite;Xin Zhao;Vel'Koz;Vayne;Lux|Thai #9999;SmellyPant #0000;Neptu #1807;I Rxxcx #4975;Elsa Tisfy3r #EUW;j3pi #EUW;;Filosofofo #dncia;DaywalkerBR #EUW;RoterZipfel #EUW

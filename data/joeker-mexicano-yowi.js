@@ -8,7 +8,7 @@ window.LOL_DATA['joeker-mexicano-yowi'] = {
   tag: 'Yowi',
   region: 'EUW',
   source: 'https://op.gg/lol/summoners/euw/Joeker%20Mexicano-Yowi',
-  updated: '2026-12-08 14:55',
+  updated: '2026-12-10 16:26',
   rank: { solo: 'Sin clasificar' },
   names: [], champs: [], badges: [],
   raw: `
