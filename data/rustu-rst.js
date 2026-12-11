@@ -9,10 +9,11 @@ window.LOL_DATA["rustu-rst"] = {
   tag: "rst",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/Rustu-rst",
-  updated: "2026-12-10 16:26",
+  updated: "2026-12-11 10:17",
   rank: { solo: "Platinum 4 · 80 LP" },
   names: [], champs: [], badges: [],
   raw: `
+F|29948860|W|1488|Naafiri|14|4|3|9|30|175|41|4|Victor|6|Volibear;Viego;Akshan;Jinx;Lux;Malphite;Naafiri;Diana;Tristana;Leona|TRAZE #ntBro;TheCarnage #106;Alavaresa #5208;I miss her #simse;KagomeAohane #UwU;j3pi #EUW;;DonPimPon #Espin;CommandoD #EUW;QisiLesser #EUW
 A|29937535|W|1287|Ezreal|18|5|10|30|63|48||8|Resilient|1|Garen;Ezreal;Lucian;Renata Glasc;Jinx;Caitlyn;Yorick;Ryze;Heimerdinger;Ashe|Josiso #Mongo;;j3pi #EUW;Blackdoglao #EUW;AllMuted49 #EUW;BABYZILLA3103 #1999;gregKiller90 #EUW;Headtourist #EUW;T0rduGenial #EUW;LookWhatICanDo #Mirox
 N|29934502|D|1670|Miss Fortune|13|5|11|16|64|37|70|5|Unlucky|4|Cho'Gath;Trundle;Vel'Koz;Kai'Sa;Miss Fortune;Kayn;Sion;Aurora;Caitlyn;Camille|j3pi #EUW;Dhib xD #EUW;Filosofofo #dncia;Joeker Mexicano #Yowi;;Ureshii #desu;Moutals #EUW;shadowMecherebel #6805;PissamNoob #GAZA;S7NS1Z #S7N
 N|29934468|W|1930|Talon|18|13|3|9|48|225|57|2|Leader|6|Shen;Udyr;Malzahar;Tristana;Neeko;Lee Sin;Talon;Galio;Miss Fortune;Thresh|BébéSchtroumpf #1505;ArcaneStorm1 #EUW;Cosmo Schtroumpf #GRAOU;GrandSchtroumpf #MSENP;SchtroumpfVolant #RV16;j3pi #EUW;;Filosofofo #dncia;pekk123 #EUNE;Knugg1 #EUW

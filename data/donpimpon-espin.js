@@ -8,10 +8,11 @@ window.LOL_DATA["donpimpon-espin"] = {
   tag: "Espin",
   region: "EUW",
   source: "https://op.gg/lol/summoners/euw/DonPimPon-Espin",
-  updated: "2026-12-10 16:26",
+  updated: "2026-12-11 10:17",
   rank: {},
   names: [], champs: [], badges: [],
   raw: `
+F|29948860|W|1488|Diana|14|8|4|5|30|146|53|5|Victor|7|Volibear;Viego;Akshan;Jinx;Lux;Malphite;Naafiri;Diana;Tristana;Leona|TRAZE #ntBro;TheCarnage #106;Alavaresa #5208;I miss her #simse;KagomeAohane #UwU;j3pi #EUW;Rustu #rst;;CommandoD #EUW;QisiLesser #EUW
 A|29946041|D|1619|Senna|18|10|17|34|83|84||7|Struggle|2|Sett;Kayle;Senna;Azir;Karma;Veigar;Yunara;Taliyah;Nidalee;Yuumi|j3pi #EUW;Filosofofo #dncia;;Yan Diomandé #Yan D;AllMuted49 #EUW;Surfyx #EUW;EVOL KISUM #EUW;Nuhat #EUW;thiemk49 #EUW;CyborgGoblin #EUW
 F|29946006|W|2029|Amumu|17|2|5|15|45|230|56|4|Victor|1|Malphite;Amumu;Mel;Jhin;Nautilus;Gwen;Qiyana;Syndra;Akshan;Karma|j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;Yan Diomandé #Yan D;No More Aatrox #アカリ;Fambeagle #EUW;ballantines #愛12a淫;rogue #koyun;캐서린 페트로바 #tvd
 F|29945959|W|1718|Wukong|16|9|8|19|62|183|59|3|Unstoppable|1|Trundle;Wukong;Vel'Koz;Jhin;Braum;Tahm Kench;Morgana;Galio;Yunara;Nautilus|j3pi #EUW;;Filosofofo #dncia;AllMuted49 #EUW;Yan Diomandé #Yan D;Maulwurfshnüfler #EUW00;lolly60 #EUW;Lesizired #EUW;Big Daddy #040;NotRustyy #3496
